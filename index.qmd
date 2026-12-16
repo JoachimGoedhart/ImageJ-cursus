@@ -1,15 +1,23 @@
 ---
-title: "Digitale beeldanalyse met ImageJ/FIJI"
+title: "Cursus digitale beeldanalyse met ImageJ/FIJI"
 ---
 
-Met de software ImageJ (FIJI) kun je beelden bekijken, bewerken en meten. In tien videocolleges leer je wat digitale beelden zijn, hoe je er kwantitatve data uit kunt halen, en hoe je ze gebruikt om vragen te beantwoorden. Deze vaardigheden kun je vervolgens op experimentele data toepassen.
+Met de software ImageJ (FIJI) kun je beelden bekijken, bewerken en meten. In tien videocolleges leer je wat digitale beelden zijn, hoe je er kwantitatve data uit kunt halen, en hoe je ze gebruikt om vragen te beantwoorden. Er zijn twee delen. Aan het eind van elke deel vind je een quiz om je theoretische kennis te testen. Na elke deel zijn er praktische oefeningen met ImageJ/FIJI om vaardigheden te leren die je later kan toepassen op experimentele data die je zelf opneemt.
 
 ### [Deel 1 · Videocolleges 1–5](deel-1.qmd)
 
-Van pixels, bitdiepte en histogrammen naar de eerste kennismaking met ImageJ/Fiji. Test je kennis met de [quiz bij deel 1](deel-1.qmd#quiz-deel-1) (vragen 1–8).
+Van pixels, bitdiepte en histogrammen naar de eerste kennismaking met ImageJ/Fiji. Test je kennis met de [quiz bij deel 1](kennistest-deel-1.qmd) (vragen 1–8).
+
+Na de quiz: [praktijkopdrachten 1–9 en antwoorden](opdrachten-deel-1.qmd).
 
 ### [Deel 2 · Videocolleges 6–10](deel-2.qmd)
 
-Werk met kleur, lookup tables, filters en reken met beelden. Leer hoe je objecten herkent en meet. Test je kennis met de [quiz bij deel 2](deel-2.qmd#quiz-deel-2) (vragen 9–20).
+Werk met kleur, lookup tables, filters en reken met beelden. Leer hoe je objecten herkent en meet. Test je kennis met de [quiz bij deel 2](kennistest-deel-2.qmd) (vragen 9–20).
 
-Bij elk college vind je een samenvatting. In de quiz kun je testen of je de stof in de video's begrepen hebt. 
+Na de quiz: [praktijkopdrachten 10–20 en antwoorden](opdrachten-deel-2.qmd).
+
+Bij elk college vind je een samenvatting. In de quiz kun je testen of je de stof in de video's begrepen hebt.
+
+::: {.course-navigation}
+[Begin met Videocolleges Deel 1](deel-1.qmd){.btn .btn-primary .course-next}
+:::

@@ -1,0 +1,13 @@
+---
+title: "Opdrachten Deel 1"
+toc: true
+toc-depth: 2
+---
+
+{{< include _praktijk-1.qmd >}}
+
+::: {.course-navigation}
+[Vorige: Kennistest Deel 1](kennistest-deel-1.qmd){.btn .btn-outline-secondary}
+
+[Volgende: Videocolleges Deel 2](deel-2.qmd){.btn .btn-primary .course-next}
+:::

@@ -1,0 +1,157 @@
+## Praktijkopdrachten deel 2 {#praktijk-deel-2}
+
+Maak deze opdrachten na videocolleges 6–10 en de theoriequiz. [Download de oefenbestanden voor deel 2 (ZIP)](downloads/imagej-oefenbestanden-deel-2.zip), pak het ZIP-bestand uit en open de beelden in Fiji. Bewaar het resultaat van opdracht 18 voor opdracht 19.
+
+### 10. Lookup tables (LUTs)
+
+Open `N1E.tif` en maak een kopie via `Image > Duplicate`. Probeer op de kopie verschillende LUTs via `Image > Lookup Tables`. Welke LUT laat details beter zien en welke geeft minder contrast? Vergelijk een weergave in valse kleuren met het grijswaardenbeeld. Lees op dezelfde plek de pixelwaarde af. Kies vervolgens `Image > Lookup Tables > Invert LUT`. Verandert de pixelwaarde nu?
+
+### 11. Contrast in kleur en grijstinten
+
+Open `HeLa-Actin.tif` en maak een kopie. Pas de blauwe LUT toe op de kopie en vergelijk het contrast met het origineel in grijstinten. Vervang blauw daarna door rood en vergelijk opnieuw. In welke weergave zijn de fijne structuren het duidelijkst?
+
+### 12. Een kleurenoverlay maken
+
+In deze HeLa-beelden markeert DAPI de celkernen, rhodamine-phalloïdine het actine en GFP een eiwit dat wordt onderzocht. De vraag is of de aanwezigheid van het GFP-gelabelde eiwit samenhangt met veranderingen in actine.
+
+1.  Open `Triple-HeLa-nucleus.tif`, `Triple-HeLa-actin.tif` en `Triple-HeLa-GFP.tif`. Voeg ze samen via `Image > Color > Merge Channels` en zet `Create Composite` uit. Sla het resultaat op als TIFF, BMP of PNG. Open het opgeslagen bestand opnieuw en controleer of het een RGB-beeld is.
+2.  Herhaal dit, maar ipv een 3-kanaals overlay maak je een overlay die kleurenblind vriendelijk is.
+3.  Vergelijk de afzonderlijke kanalen en de overlay. Kun je het effect van het met GFP gemarkeerde eiwit zien?
+4.  Presenteer de individuele beelden en de overlay naast elkaar op de juiste wijze.
+5.  Ga uit van een beeldbreedte van 240 µm. Kalibreer het beeld en voeg een schaalbalk van 20 µm toe.
+
+### 13. Meten in een ROI
+
+Op de westernblot in `Blot-Phosphorylation.tif` zie je vijf tijdstippen (0, 5, 10, 30 en 60 minuten) na stimulatie met een groeihormoon. Donkere banden wijzen hier op meer fosforylering; de achtergrond is licht.
+
+1.  Meet de intensiteit van elke band met een ROI (een geselecteerd meetgebied) en meet ook de achtergrond. Keer het beeld zo om dat de banden hogere pixelwaarden hebben dan de achtergrond. Gebruik je daarvoor `Edit > Invert` of `Image > Lookup Tables > Invert LUT`? Hoe corrigeer je voor de achtergrond?
+2.  Open `Blot-Actin-control.tif`. Dit is de laadcontrole van dezelfde monsters. Meet de vijf actinebanden en corrigeer ook hier voor de achtergrond.
+3.  Hoe gebruik je de laadcontrole om de fosforylering op de vijf tijdstippen te vergelijken? Kies een manier om het resultaat te presenteren.
+
+### 14. Een verschuiving tussen kanalen corrigeren
+
+Open `HeLa-Nucleus.tif` en `HeLa-NES.tif`. De beelden tonen respectievelijk een cyaan fluorescerend eiwit in de kern en een geel fluorescerend eiwit in het cytoplasma. Maak een kleurenoverlay om de verschuiving tussen de opnamen zichtbaar te maken.
+
+1.  Kies `Image > Color > Merge Channels` en laat `Create Composite` aan. Kies met de schuifbalk één kanaal.
+2.  Selecteer in dat kanaal het volledige beeld via `Edit > Selection > Select All`. Knip en plak de selectie. Verplaats de geplakte selectie met de pijltjestoetsen totdat de kanalen goed zijn uitgelijnd.
+3.  Kies `Image > Color > Stack to RGB`. Sla de uitgelijnde overlay op als PNG of TIFF.
+
+### 15. Het verschil tussen TIFF en JPEG zichtbaar maken
+
+Open `mTurquoise-Tubulin-8bit.tif` en `mTurquoise-Tubulin-8bit.jpg`. Als Fiji de JPEG als RGB opent, maak dan een 8-bits grijswaardenkopie. Trek de JPEG af van de TIFF via `Process > Image Calculator` en vink `32-bit (float) result` aan zodat negatieve verschillen behouden blijven. Pas het weergavecontrast van het verschilbeeld aan. Waar zie je de grootste verschillen?
+
+### 16. Beeldkwaliteit beoordelen
+
+Open `UV-Flatfield_40x-01.TIF`, `UV-Flatfield_40x-02.TIF` en de achtergrondopname `UV-Flatfield_40x-bg.TIF`. De eerste twee zijn opnamen van dezelfde homogene fluorescerende oplossing onder UV-licht.
+
+1.  Corrigeer beide beelden voor de achtergrond. Deel het ene gecorrigeerde beeld door het andere met `Process > Image Calculator` en maak een 32-bits resultaat. Wat verwacht je bij twee identieke beelden? Controleer dat door een beeld door zichzelf te delen.
+2.  Maak een histogram van het quotiënt van de twee verschillende opnamen. Waardoor liggen de waarden verspreid rond 1?
+3.  Pas op beide gecorrigeerde beelden hetzelfde `Smooth`- of `Median`-filter toe. Deel ze opnieuw en vergelijk de histogrammen. Herhaal dit op nieuwe kopieën met een mediaanfilter met straal 10 pixels.
+
+### 17. Kolonies tellen
+
+Open `colonies.tif`. Kies een drempelwaarde, maak een binair masker en tel de kolonies met `Analyze > Analyze Particles`. Probeer vóór het drempelen een filter toe te passen en vergelijk de resultaten. Is de segmentatie met filter een verbetering? Wat kun je doen om aaneengesloten kolonies te splitsen?
+
+Is het nauwkeuriger om met de hand te tellen? Wat is het nadeel van een handmatige telling?
+
+### 18. Vlakveldcorrectie
+
+Open `Objects-illumination-uneven.tif`. Trek ongeveer 108 af als achtergrondwaarde en bekijk het histogram via `Analyze > Histogram`. Wat valt op? Corrigeer de ongelijke belichting door het achtergrond gecorrigeerde beeld te delen door `UV-Flatfield_40x.TIF`. Gebruik een 32-bits resultaat en vermenigvuldig het met het maximum `UV-Flatfield_40x.TIF` (1588). Vergelijk het histogram met dat van het ongecorrigeerde beeld. Zet het resultaat om naar 8-bits grijswaarden en sla het op voor opdracht 19.
+
+### 19. Oppervlakte en intensiteit per object meten
+
+Maak van het gecorrigeerde beeld uit opdracht 18 een kopie. Segmenteer de ronde objecten op de kopie door een drempel te kiezen en een binair masker te maken. Gebruik `Analyze > Analyze Particles` met `Add to Manager` om de ROI’s op te slaan.
+
+Meet voor elk object `Area` en `Mean gray value`. Op welk beeld voer je die metingen uit? Voor welke grootheid is de vlakveldcorrectie nodig? Kun je in de resultaten twee groepen onderscheiden, met zwak en sterk signaal?
+
+### 20. Verandering van celoppervlakte visualiseren
+
+Open `Thrombin-control.tif`. Gebruik de schuifbalk om te bekijken hoe de cellen in de loop van de tijd veranderen. Kopieer met `Image > Duplicate` het eerste beeld (00:00) en het laatste beeld (20:00). Zet ze zo nodig om naar 8-bits grijswaarden en segmenteer met vergelijkbare instellingen. Controleer dat in beide maskers de achtergrond 0 is en de celpixels 255 zijn. Tip: gebruik `Process > Binary > Fill Holes` om gaten in het binary image op te vullen
+
+1.  Trek via `Process > Math > Subtract` 254 af van het eerste 8-bits masker en 253 van het tweede.
+2.  Tel de twee beelden op via `Process > Image Calculator`. Gebruik Brightness/Contrast om het nieuwe beeld goed weer te geven (schaal tussen 0 en 3). Welke waarden komen in het resultaat voor? Kies via `Image > Color > Edit LUT` zwart voor 0, wit voor 3 en twee verschillende kleuren voor 1 en 2. Wat stelt elke kleur voor?
+
+## Controleer je antwoorden {#antwoorden-deel-2}
+
+Open een antwoord nadat je de opdracht zelf hebt geprobeerd.
+
+::: {.callout-note collapse="true" title="10. Lookup tables (LUTs)"}
+Een LUT verandert welke kleur bij elke pixelwaarde hoort. Ook `Invert LUT` wijzigt alleen die koppeling. Op dezelfde plek lees je dus dezelfde waarde af, zelfs als een helder detail er donker uit gaat zien. Bij een LUT zoals `Fire` kunnen kleine intensiteitsverschillen opvallen als ze aan weerszijden van een kleurovergang liggen. Een LUT met weinig helderheidsverschil in het relevante bereik kan details juist minder zichtbaar maken.
+:::
+
+::: {.callout-note collapse="true" title="11. Contrast in kleur en grijstinten"}
+De fijne actinestructuren zijn doorgaans het duidelijkst in grijstinten, want wit op zwart geeft het hoogst mogelijke contrast. De blauwe LUT oogt donkerder en kleine helderheidsverschillen vallen minder op. Rood kan beter leesbaar zijn dan blauw, maar geeft nog steeds een lager contrast dan een greyscale LUT.
+:::
+
+::: {.callout-note collapse="true" title="12. Een kleurenoverlay maken"}
+Als je een overlay maakt, controleer dan dat het opgeslagen resultaat een RGB-beeld is. Voor een kleurenblind-vriendelijke weergave maak je een overlay van de actine beeld met het GFP beeld. Gebruik daarbij de kleuren Magenta (=Rood+Blauw) en Groen.
+
+Toon de twee kanalen los om te laten zien welke cellen GFP-signaal hebben en hoe hun actine eruitziet. De cellen met GFP hebben een helderder actine skelet (er is meer gepolymeriseerd actine aanwezig). De overlay wordt gebruikt om dat beter zichtbaar te maken. Voor de juiste presentatie van meerkanaals data laat je de individuele kanalen zien in grijstinten, naast de overlay. Stel met `Analyze > Set Scale` de afstand in pixels in op 696, de bekende afstand op 240 en de eenheid op µm. Vervolgens kun je een scalebar plaatsen in de hoek rechtsonder. Let op; deselecteer "overlay" dan wordt de scalebar aan je plaatje toegevoegd. Dit is onherstelbaar, en noodzakelijk als je het plaatje wilt opslaan met de scalebar erin. Doe dit niet met ruwe data!
+
+![Voorbeeldafbeelding: de drie afzonderlijke HeLa-kanalen naast de RGB-overlay met kleurlegenda en een schaalbalk van 20 µm.](images/antwoorden/opdracht-12.png)
+:::
+
+::: {.callout-note collapse="true" title="13. Meten in een ROI"}
+Gebruik `Edit > Invert` op kopieën van beide blots zodat de banden hogere waarden krijgen dan de achtergrond. `Invert LUT` maakt de banden alleen optisch helder. Gebruik ROIs van dezelfde grootte en meet de gemiddelde grijswaarde in van een band. Verplaats de ROI net naast de band en meet de achtergrondwaarde. Trek de gemiddelde achtergrondwaarde af van de gemiddelde waarde in de band-ROI. Dit is het signaal per band (gecorrigeerde fosforyleringssignaal).
+
+Dezelfde procedure kan gevolgd worden voor de laadcontrole.
+
+Deel per tijdstip het gecorrigeerde fosforyleringssignaal door het gecorrigeerde actinesignaal. Laat in een tabel of lijngrafiek zien hoe deze verhouding door de tijd verandert. De precieze waarden hangen af van de gekozen bandgrenzen en achtergrond-ROI’s.
+:::
+
+::: {.callout-note collapse="true" title="14. Een verschuiving tussen kanalen corrigeren"}
+Zorg bij uitlijnen er voor dat de kern netjes omgeven wordt door het cytoplasma. Controleer bij meerdere cellen of de kern op een aannemelijke plek binnen de cel valt en of een verschuiving in dezelfde richting het beeld als geheel verbetert. Sla de RGB-overlay op als presentatiebeeld.
+
+![Voorbeeldafbeelding: de overlay vóór en na de uitlijning, met dezelfde kleuren en uitsnede. Vermeld de toegepaste verschuiving in pixels.](images/antwoorden/opdracht-14.png)
+:::
+
+::: {.callout-note collapse="true" title="15. Het verschil tussen TIFF en JPEG zichtbaar maken"}
+Een identieke kopie zou bij aftrekken overal nul opleveren. In het verschilbeeld zie je zowel positieve als negatieve waarden doordat JPEG bij het comprimeren informatie weglaat. Vergroot het weergavecontrast rond nul om kleine afwijkingen zichtbaar te maken. Kijk naar randen, fijne structuren en eventuele blokpatronen. De contrastinstelling verandert de verschilwaarden zelf niet.
+
+![Voorbeeldafbeelding: een uitsnede van het 32-bits verschilbeeld, met een legenda die aangeeft hoe negatieve waarden, nul en positieve waarden worden weergegeven.](images/antwoorden/opdracht-15.png)
+:::
+
+::: {.callout-note collapse="true" title="16. Beeldkwaliteit beoordelen"}
+Trek van beide vlakveldopnamen dezelfde achtergrond af. Je kunt de achtergrondopname pixel voor pixel aftrekken, of het gemiddelde ervan als constante gebruiken. Beide zijn goed.
+
+Bij twee identieke beelden is het quotiënt 1 waar de noemer niet nul is. Voor de twee meegeleverde opnamen ligt het quotiënt dicht bij 1, maar opnamevariatie en ruis zorgen voor spreiding. Eerst filteren vermindert die spreiding. Met een grotere radius wordt de piek smaller. In beelden met structuur zal zo'n groot filter sterk de lokale verschillen afvlakken.
+:::
+
+::: {.callout-note collapse="true" title="17. Kolonies tellen"}
+Een drempelwaarde tussen de 40 en 50 werkt hier redelijk goed. Een lage drempelwaarde kan naburige kolonies samenvoegen en een hoge drempel kan zwakke kolonies missen.
+
+Een filter zal ruis onderdrukken, en daarmee de segmentatie verbeteren.
+
+`Watershed` kan gebruikt worden om aaneengesloten kolonies scheiden.
+
+Uiteindelijk is een handmatige telling nauwkeuriger, maar dat zal veel tijd kosten.
+:::
+
+::: {.callout-note collapse="true" title="18. Vlakveldcorrectie"}
+Het histogram laat diverse grijswaardes zien, terwijl er ogenschijnlijk maar twee soorten objecten zijn. Dit komt door de oneven belichting.
+
+Na correctie hoort een object met gelijk signaal aan de rand en in het midden vergelijkbare waarden te hebben. In het histogram zijn de twee intensiteitsgroepen daardoor beter te onderscheiden.
+
+![Voorbeeldafbeelding: het ongecorrigeerde beeld en het gecorrigeerde 32-bits beeld naast elkaar, met hetzelfde weergavebereik en eventueel een histogram per beeld.](images/antwoorden/opdracht-18.png)
+:::
+
+::: {.callout-note collapse="true" title="19. Oppervlakte en intensiteit per object meten"}
+Als het beeld 8-bit is, dan is een drempelwaarde van 100 (of lager) goed voor thresholding. Gebruik het binaire masker om de ROIs te vinden. Daarna gebruik je de ROIs voor de metingen. Voor de mean gray value moet je het gecorrigeerde beeld gebruiken. Voor het bepalen van het oppervlakte heb je slechts de ROIs nodig en maakt het niet uit of je het gecorrigeerde beeld gebruikt of het binaire beeld.
+
+Na meting van de grijswaardes verwacht in de kolom `Mean` twee groepen: objecten met een waarde van \~3100 en objecten met de helft van deze helderheid. Deze waardes komen overeen met de waardes die in het histogram horen bij de twee pieken (zie opdracht 18).
+:::
+
+::: {.callout-note collapse="true" title="20. Verandering van celoppervlakte visualiseren"}
+De som van de twee maskers levert vier categorieën op:
+
+| Waarde | Betekenis                                |
+|--------|------------------------------------------|
+| 0      | Achtergrond op beide tijdstippen (zwart) |
+| 1      | oppervlak zichtbaar op eerste tijdspunt  |
+| 2      | oppervlak zichtbaar op laatste tijdspunt |
+| 3      | Cel op beide tijdstippen (wit)           |
+
+Bij trombine alleen zie je meer gebied dat eerst wel en later niet door een cel wordt ingenomen dan andersom. Dat past bij het intrekken van de cellen, zoals ook zichtbaar was in het filmpje.
+
+![Voorbeeldafbeelding: de twee vierkleurenkaarten naast elkaar, met één legenda voor achtergrond, verlies, winst en overlap. Vermeld de tijdstippen en gebruikte segmentatie-instellingen.](images/antwoorden/opdracht-20.png)
+:::

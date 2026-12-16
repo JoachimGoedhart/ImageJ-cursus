@@ -1,0 +1,12 @@
+---
+title: "Kennistest Deel 1"
+toon-kennistest: true
+---
+
+{{< include _deel-1-inhoud.qmd >}}
+
+::: {.course-navigation}
+[Vorige: Videocolleges Deel 1](deel-1.qmd){.btn .btn-outline-secondary}
+
+[Volgende: Opdrachten Deel 1](opdrachten-deel-1.qmd){.btn .btn-primary .course-next}
+:::

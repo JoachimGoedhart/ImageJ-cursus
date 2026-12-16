@@ -4,21 +4,25 @@ project:
   render:
     - index.qmd
     - deel-1.qmd
+    - kennistest-deel-1.qmd
+    - opdrachten-deel-1.qmd
     - deel-2.qmd
+    - kennistest-deel-2.qmd
+    - opdrachten-deel-2.qmd
   resources:
     - quiz.js
+    - downloads/*.zip
 
 website:
   title: "ImageJ-cursus"
-  site-url: https://joachimgoedhart.github.io/imagej-course/
+  site-url: https://joachimgoedhart.github.io/imagej-cursus/
   navbar:
+    title: false
     left:
-      - href: index.qmd
-        text: Start
       - href: deel-1.qmd
-        text: Colleges 1–5
+        text: Deel 1
       - href: deel-2.qmd
-        text: Colleges 6–10
+        text: Deel 2
 
 lang: nl
 

@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nl" xml:lang="nl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.26">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Opdrachten Deel 1 – ImageJ-cursus</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-f93c2b1f3f0577f377aefa4848a86a36.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Geen resultaten",
+    "search-matching-documents-text": "Gevonden documenten",
+    "search-copy-link-title": "Kopieer link om te zoeken",
+    "search-hide-matches-text": "Extra overeenkomsten verbergen",
+    "search-more-match-text": "meer overeenkomst in dit document",
+    "search-more-matches-text": "meer overeenkomsten in dit document",
+    "search-clear-button-title": "Wissen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuleren",
+    "search-submit-button-title": "Verzenden",
+    "search-label": "Zoeken"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+            <div id="quarto-search" class="" title="Zoeken"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Schakel navigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./deel-1.html"> 
+<span class="menu-text">Deel 1</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./deel-2.html"> 
+<span class="menu-text">Deel 2</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Op deze pagina</h2>
+   
+  <ul class="collapse">
+  <li><a href="#praktijk-deel-1" id="toc-praktijk-deel-1" class="nav-link active" data-scroll-target="#praktijk-deel-1">Praktijkopdrachten deel 1</a></li>
+  <li><a href="#antwoorden-deel-1" id="toc-antwoorden-deel-1" class="nav-link" data-scroll-target="#antwoorden-deel-1">Controleer je antwoorden</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Opdrachten Deel 1</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="praktijk-deel-1" class="level2">
+<h2 class="anchored" data-anchor-id="praktijk-deel-1">Praktijkopdrachten deel 1</h2>
+<p>Maak deze opdrachten na videocolleges 1–5 en de theoriequiz. <a href="downloads/imagej-oefenbestanden-deel-1.zip">Download de oefenbestanden voor deel 1 (ZIP)</a>, pak het ZIP-bestand uit en open de beelden in Fiji. Bewaar bewerkte beelden onder een nieuwe naam.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Aan de slag met Fiji">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Aan de slag met Fiji
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>Openen en sluiten.</strong> Open <code>Nucleus.tif</code> via <code>File &gt; Open</code>. In dit grijswaardenbeeld zijn de celkernen gemarkeerd. De bestandsnaam staat in de titelbalk; met <code>Image &gt; Rename</code> kun je het venster hernoemen. Sluit het beeld via <code>File &gt; Close</code> en open het opnieuw door het bestand op de Fiji-werkbalk te slepen. Gebruik op een Mac de Command-toets waar een sneltoets in de Windows-versie Ctrl gebruikt.</p>
+<p><strong>Zoomen en verschuiven.</strong> Open <code>HeLa-Actin.tif</code>. Zoom in en uit met het vergrootglas of met <code>+</code> en <code>−</code>. Dubbelklik op het vergrootglas om naar 100% terug te gaan. Als het ingezoomde beeld niet in het venster past, verschuif je de uitsnede met het handje of door met de spatiebalk ingedrukt te slepen.</p>
+<p><strong>Kopiëren en uitsnijden.</strong> Open <code>Nucleus.tif</code> en maak met <code>Image &gt; Duplicate</code> een kopie. Je vindt alle open beelden onder <code>Window</code>. Teken met het rechthoekgereedschap een selectie om een celkern. Verplaats de selectie door van binnenuit te slepen en pas de grootte aan via de hoekpunten. Gebruik opnieuw <code>Image &gt; Duplicate</code> om alleen die uitsnede te kopiëren. Selecteer een andere kern in het oorspronkelijke beeld en probeer <code>Image &gt; Crop</code>. Klik buiten de selectie om haar op te heffen.</p>
+<p><strong>Pixelwaarden bekijken.</strong> Open <code>HeLa-Actin.tif</code>. Boven het beeld staat dat het 512 × 512 pixels groot is en een bitdiepte van 8 bit heeft. Beweeg de aanwijzer over het beeld om de positie en pixelwaarde in de statusbalk te zien. Zoom ver in om de losse pixels te onderscheiden. De waarden lopen van 0 tot en met 255. Open <code>Analyze &gt; Histogram</code>, klik op <code>Live</code> en verschuif een rechthoekige selectie. Kijk hoe het histogram mee verandert.</p>
+</div>
+</div>
+</div>
+<section id="intensiteitswaarden" class="level3">
+<h3 class="anchored" data-anchor-id="intensiteitswaarden">1. Intensiteitswaarden</h3>
+<p>Open <code>Illusion-Whites_illusion.tif</code>. Lijken de grijze rechthoeken onder A en B even licht? Beweeg de aanwijzer over de rechthoeken en noteer de grijswaarden uit de statusbalk. Zijn ze gelijk?</p>
+</section>
+<section id="weergave-vergelijken" class="level3">
+<h3 class="anchored" data-anchor-id="weergave-vergelijken">2. Weergave vergelijken</h3>
+<p>Open <code>Hela-Nucleus-treated.tif</code> en <code>Hela-Nucleus-untreated.tif</code>. Beide beelden zijn met dezelfde opname-instellingen gemaakt. Vergelijk enkele pixelwaarden in de celkernen. Open daarna voor elk beeld <code>Image &gt; Adjust &gt; Brightness/Contrast</code> en gebruik <code>Set</code> om dezelfde minimum- en maximumwaarde voor de weergave in te stellen. Welk monster fluoresceert sterker?</p>
+</section>
+<section id="een-verborgen-boodschap-zichtbaar-maken" class="level3">
+<h3 class="anchored" data-anchor-id="een-verborgen-boodschap-zichtbaar-maken">3. Een verborgen boodschap zichtbaar maken</h3>
+<p>Open <code>invisible-message.tif</code>. Pas <code>Brightness/Contrast</code> aan totdat de donkere details zichtbaar worden. Welke informatie was eerst moeilijk te zien?</p>
+</section>
+<section id="beeld--en-bestandsgrootte" class="level3">
+<h3 class="anchored" data-anchor-id="beeld--en-bestandsgrootte">4. Beeld- en bestandsgrootte</h3>
+<ol type="1">
+<li>Bereken hoeveel bytes een beeld van 100 × 100 pixels met een bitdiepte van 8 bit inneemt. Maak zo’n beeld in Fiji, sla het op als <code>Raw</code> en controleer het aantal bytes via de bestandsinformatie van Finder of Verkenner.</li>
+<li>Open het bestand via <code>File &gt; Import &gt; Raw</code>. Waarom moet je afmetingen en beeldtype opgeven? Probeer het bestand als 80 × 125 pixels te openen. Waarom lukt dat?</li>
+<li>Sla hetzelfde beeld van 100 × 100 pixels op als TIFF en vergelijk de grootte met die van het Raw-bestand. Wat staat er naast de pixelwaarden in het TIFF-bestand?</li>
+<li>Herhaal de berekening en controle voor een 16-bits beeld van 100 × 100 pixels. Hoe groot is vervolgens een 16-bits timelapsestack met 200 beelden van 1000 × 1000 pixels? Je kunt dit controleren door bij een nieuw beeld het aantal slices op 200 te zetten.</li>
+</ol>
+</section>
+<section id="lijnlengte-meten" class="level3">
+<h3 class="anchored" data-anchor-id="lijnlengte-meten">5. Lijnlengte meten</h3>
+<p>Open <code>Line-length.tif</code>. Schat welke van de twee lijnen langer is. Trek met het lijninstrument een meetlijn van begin tot eind over elk lijnstuk en kies <code>Analyze &gt; Measure</code>. Komen de metingen overeen met je eerste indruk?</p>
+</section>
+<section id="diameters-meten" class="level3">
+<h3 class="anchored" data-anchor-id="diameters-meten">6. Diameters meten</h3>
+<p>Open <code>Dot-sizes.tif</code>. Schat welke van de twee middelste stippen groter is. Meet beide diameters door het midden van de stippen en noteer de eenheid. Voeg via <code>Analyze &gt; Tools &gt; Scale Bar</code> een schaalbalk toe. Klopt de lengte van de balk met je meting?</p>
+</section>
+<section id="een-schaalbalk-toevoegen" class="level3">
+<h3 class="anchored" data-anchor-id="een-schaalbalk-toevoegen">7. Een schaalbalk toevoegen</h3>
+<p>Open <code>HeLa-Actin.tif</code>. Controleer of het beeld in µm is gekalibreerd. Waaraan zie je dat? Voeg rechtsonder een schaalbalk toe die past bij de grootte van het beeld.</p>
+</section>
+<section id="tiff-en-jpeg-vergelijken" class="level3">
+<h3 class="anchored" data-anchor-id="tiff-en-jpeg-vergelijken">8. TIFF en JPEG vergelijken</h3>
+<p>Vergelijk de bestandsgroottes van <code>mTurquoise-Tubulin-8bit.tif</code> en <code>mTurquoise-Tubulin-8bit.jpg</code>. Open beide, zoom op dezelfde plek in en kijk of je verschillen ziet. Het TIFF-bestand bewaart de pixelinformatie zonder verlies; JPEG gooit bij het comprimeren informatie weg. Bij foto’s met geleidelijke overgangen valt dat vaak minder op.</p>
+</section>
+<section id="histogram" class="level3">
+<h3 class="anchored" data-anchor-id="histogram">9. Histogram</h3>
+<p>Open <code>Nucleus-16bit.tif</code>. Zet het histogram naast het beeld en klik op <code>Live</code>. Probeer de volgende handelingen op afzonderlijke kopieën. Welke veranderen de opgeslagen pixelwaarden?</p>
+<ul>
+<li>Pas helderheid en contrast aan met <code>Brightness/Contrast</code>.</li>
+<li>Keer de pixelwaarden om via <code>Edit &gt; Invert</code>.</li>
+<li>Kies <code>Fire</code> of <code>Red</code> via <code>Image &gt; Lookup Tables</code>.</li>
+<li>Zet het beeld om via <code>Image &gt; Type &gt; 8-bit</code>.</li>
+</ul>
+</section>
+</section>
+<section id="antwoorden-deel-1" class="level2">
+<h2 class="anchored" data-anchor-id="antwoorden-deel-1">Controleer je antwoorden</h2>
+<p>Open een antwoord nadat je de opdracht zelf hebt geprobeerd.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="1. Intensiteitswaarden">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Intensiteitswaarden
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>De grijze vlakken kunnen verschillend lijken door de zwarte en witte strepen eromheen. Meet binnen de vlakken, uit de buurt van de randen: beide geven dezelfde grijswaarde (180). Het verschil zit in de waarneming, niet in de gemeten pixelwaarde.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled" title="2. Weergave vergelijken">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Weergave vergelijken
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>In het onbehandelde monster (<code>Hela-Nucleus-untreated.tif</code>) fluoresceren de kernen sterker. Met hetzelfde weergavebereik staat dezelfde grijstint in beide beelden voor dezelfde pixelwaarde. Met aparte automatische bereiken kunnen twee verschillende intensiteiten er even helder uitzien. Vergelijk voor een meting meerdere kernen en neem zo nodig de achtergrond mee.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled" title="3. Een verborgen boodschap zichtbaar maken">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Een verborgen boodschap zichtbaar maken
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Verlaag het maximum van het weergavebereik totdat de zwakke delen zich aftekenen tegen de achtergrond. Ga niet zo ver dat alle lichte details samenvallen. De boodschap zat al in de pixelwaarden; de aanpassing verandert alleen de weergave zolang je niet op <code>Apply</code> klikt.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/antwoorden/opdracht-03.png" class="img-fluid figure-img"></p>
+<figcaption>Voorbeeldafbeelding: een weergave van <code>invisible-message.tif</code> waarin de verborgen boodschap leesbaar is, met het ingestelde minimum en maximum in het bijschrift.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled" title="4. Beeld- en bestandsgrootte">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Beeld- en bestandsgrootte
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Een 8-bits beeld van 100 × 100 pixels bevat 10.000 bytes aan pixeldata. Bij 16 bit is dat 20.000 bytes. Een stack van 200 × 1000 × 1000 pixels met 16 bit bevat 400.000.000 bytes aan pixeldata (400 MB, ongeveer 381 MiB).</p>
+<p>Een Raw-bestand bevat hier alleen de pixeldata. Fiji moet weten hoe de bytes worden gegroepeerd en over de rijen worden verdeeld. Ook 80 × 125 geeft 10.000 pixels, maar de rijlengte is anders. TIFF bevat daarnaast onder meer informatie over de afmetingen, bitdiepte en eventueel kalibratie. Die informatie verklaart het verschil in bestandsgrootte bij een onbewerkte, ongecomprimeerde export.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled" title="5. Lijnlengte meten">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Lijnlengte meten
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>De centrale lijnstukken horen bij meting ongeveer even lang uit te komen. Meet alleen tussen de uiteinden van het rechte lijnstuk; neem de pijlvleugels en de omringende figuren niet mee. Een verschil van enkele pixels kan ontstaan doordat je net andere eindpunten kiest.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled" title="6. Diameters meten">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Diameters meten
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>De twee middelste stippen lijken door hun omgeving verschillend van grootte. Gemeten door het midden zijn hun diameters ongeveer gelijk. Het bronbestand is gekalibreerd in inch; controleer dat via <code>Analyze &gt; Set Scale</code>. Een balk van 0,2 inch is ongeveer 36 pixels in dit beeld en hoort dus ongeveer zo lang te zijn als een middendiameter.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled" title="7. Een schaalbalk toevoegen">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Een schaalbalk toevoegen
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Boven het beeld zie je de afmetingen in µm. Je kunt de eenheid en de schaal ook controleren via <code>Analyze &gt; Set Scale</code>. Het beeld is ongeveer 109 µm breed, dus een balk van 20 µm is een bruikbare keuze. Dat is ongeveer 94 pixels, iets minder dan een vijfde van de beeldbreedte.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/antwoorden/opdracht-07.png" class="img-fluid figure-img"></p>
+<figcaption>Voorbeeldafbeelding: <code>HeLa-Actin.tif</code> met rechtsonder een duidelijk leesbare schaalbalk van 20 µm.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled" title="8. TIFF en JPEG vergelijken">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>TIFF en JPEG vergelijken
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>In de meegeleverde bestanden is de TIFF ongeveer 263 kB en de JPEG ongeveer 14,5 kB. De beelden lijken op normale grootte sterk op elkaar. Ingezoomd kun je bij JPEG onder meer blokjes, kleine veranderingen langs randen of verlies van fijne details zien. Bij opdracht 15 maak je de verschillen meetbaar.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled" title="9. Histogram">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Histogram
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><code>Edit &gt; Invert</code> en de omzetting naar 8 bit veranderen de pixelwaarden. Bij 8 bit worden de waarden naar maximaal 256 niveaus teruggebracht; het ingestelde weergavebereik kan daarbij bepalen welke waarden samenvallen. Een andere LUT en een aanpassing van <code>Brightness/Contrast</code> zonder <code>Apply</code> veranderen alleen de weergave. De verdeling van de oorspronkelijke pixelwaarden blijft dan gelijk.</p>
+</div>
+</div>
+</div>
+<div class="course-navigation">
+<p><a href="./kennistest-deel-1.html" class="btn btn-outline-secondary">Vorige: Kennistest Deel 1</a></p>
+<p><a href="./deel-2.html" class="btn btn-primary course-next">Volgende: Videocolleges Deel 2</a></p>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Gekopieerd!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Gekopieerd!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/joachimgoedhart\.github\.io\/imagej-cursus\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
