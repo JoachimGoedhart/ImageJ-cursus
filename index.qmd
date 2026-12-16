@@ -1,0 +1,15 @@
+---
+title: "Digitale beeldanalyse met ImageJ/FIJI"
+---
+
+Met de software ImageJ (FIJI) kun je beelden bekijken, bewerken en meten. In tien videocolleges leer je wat digitale beelden zijn, hoe je er kwantitatve data uit kunt halen, en hoe je ze gebruikt om vragen te beantwoorden. Deze vaardigheden kun je vervolgens op experimentele data toepassen.
+
+### [Deel 1 · Videocolleges 1–5](deel-1.qmd)
+
+Van pixels, bitdiepte en histogrammen naar de eerste kennismaking met ImageJ/Fiji. Test je kennis met de [quiz bij deel 1](deel-1.qmd#quiz-deel-1) (vragen 1–8).
+
+### [Deel 2 · Videocolleges 6–10](deel-2.qmd)
+
+Werk met kleur, lookup tables, filters en reken met beelden. Leer hoe je objecten herkent en meet. Test je kennis met de [quiz bij deel 2](deel-2.qmd#quiz-deel-2) (vragen 9–20).
+
+Bij elk college vind je een samenvatting. In de quiz kun je testen of je de stof in de video's begrepen hebt. 

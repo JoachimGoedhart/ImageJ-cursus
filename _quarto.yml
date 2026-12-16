@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - deel-1.qmd
+    - deel-2.qmd
+  resources:
+    - quiz.js
+
+website:
+  title: "ImageJ-cursus"
+  site-url: https://joachimgoedhart.github.io/imagej-course/
+  navbar:
+    left:
+      - href: index.qmd
+        text: Start
+      - href: deel-1.qmd
+        text: Colleges 1–5
+      - href: deel-2.qmd
+        text: Colleges 6–10
+
+lang: nl
+
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc-title: Op deze pagina

@@ -1,0 +1,1 @@
+Sitemap: https://joachimgoedhart.github.io/imagej-course/sitemap.xml

@@ -1,0 +1,45 @@
+.course-video {
+  margin-bottom: .65rem;
+  background: #172a39;
+}
+
+.quiz-question {
+  border: 1px solid var(--bs-border-color);
+  border-inline-start-width: .25rem;
+  border-radius: .4rem;
+  padding: 1rem;
+  margin: 0 0 1rem;
+}
+
+.quiz-question legend {
+  font-size: 1rem;
+  margin-bottom: .5rem;
+}
+
+.quiz-question label {
+  display: flex;
+  align-items: baseline;
+  gap: .5rem;
+  padding: .25rem 0;
+  cursor: pointer;
+}
+
+.quiz-question label input {
+  flex: none;
+}
+
+.quiz-question[data-result="correct"] {
+  border-inline-start-color: #14704b;
+}
+
+.quiz-question[data-result="incorrect"] {
+  border-inline-start-color: #a44917;
+}
+
+.quiz-feedback {
+  margin: 0;
+}
+
+.quiz-question[data-result] .quiz-feedback {
+  margin-top: .75rem;
+}

@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nl" xml:lang="nl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.26">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Deel 1 · Videocolleges 1–5 – ImageJ-cursus</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-f93c2b1f3f0577f377aefa4848a86a36.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Geen resultaten",
+    "search-matching-documents-text": "Gevonden documenten",
+    "search-copy-link-title": "Kopieer link om te zoeken",
+    "search-hide-matches-text": "Extra overeenkomsten verbergen",
+    "search-more-match-text": "meer overeenkomst in dit document",
+    "search-more-matches-text": "meer overeenkomsten in dit document",
+    "search-clear-button-title": "Wissen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuleren",
+    "search-submit-button-title": "Verzenden",
+    "search-label": "Zoeken"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">ImageJ-cursus</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Zoeken"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Schakel navigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Start</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./deel-1.html" aria-current="page"> 
+<span class="menu-text">Colleges 1–5</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./deel-2.html"> 
+<span class="menu-text">Colleges 6–10</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Op deze pagina</h2>
+   
+  <ul class="collapse">
+  <li><a href="#college-1" id="toc-college-1" class="nav-link active" data-scroll-target="#college-1">Videocollege 1 · Introductie tot digitale beeldanalyse</a></li>
+  <li><a href="#college-2" id="toc-college-2" class="nav-link" data-scroll-target="#college-2">Videocollege 2 · Beeld en camera als matrix</a></li>
+  <li><a href="#college-3" id="toc-college-3" class="nav-link" data-scroll-target="#college-3">Videocollege 3 · Bits, bytes en bitdiepte</a></li>
+  <li><a href="#college-4" id="toc-college-4" class="nav-link" data-scroll-target="#college-4">Videocollege 4 · Histogram, helderheid en contrast</a></li>
+  <li><a href="#college-5" id="toc-college-5" class="nav-link" data-scroll-target="#college-5">Videocollege 5 · Aan de slag met ImageJ (Fiji)</a></li>
+  <li><a href="#quiz-deel-1" id="toc-quiz-deel-1" class="nav-link" data-scroll-target="#quiz-deel-1">Test je kennis</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Deel 1 · Videocolleges 1–5</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="college-1" class="level2">
+<h2 class="anchored" data-anchor-id="college-1">Videocollege 1 · Introductie tot digitale beeldanalyse</h2>
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/LtfEUUmN0Hw" title="Videocollege 1: Introductie tot digitale beeldanalyse" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
+</div>
+<p><a href="https://youtu.be/LtfEUUmN0Hw">Bekijk college 1 op YouTube</a></p>
+<section id="samenvatting-1" class="level3">
+<h3 class="anchored" data-anchor-id="samenvatting-1">Samenvatting</h3>
+<p>Met digitale beeldanalyse haal je informatie uit beelden. In de celbiologie kun je met microscopiebeelden meten wanneer cellen delen en hoe snel en in welke richting ze bewegen. Waar een tekening vooral laat zien hoe een cel eruitziet, laten metingen zien hoe groot een verschil is of hoe vaak een patroon voorkomt.</p>
+<p><strong>Sleutelbegrippen</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>Definitie</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Beeldbewerking</td>
+<td>Het verwerken of analyseren van digitale afbeeldingen om er informatie uit te halen.</td>
+</tr>
+<tr class="even">
+<td>Lichtgevoelige chip</td>
+<td>Elektronische sensor in een camera of telefoon die licht omzet in een digitaal signaal.</td>
+</tr>
+<tr class="odd">
+<td>Beeldherkenning</td>
+<td>Automatisch identificeren van objecten of patronen in een afbeelding (bijv. nummerborden, vingerafdrukken).</td>
+</tr>
+<tr class="even">
+<td>Quantitatieve microscopie</td>
+<td>Microscopie waarbij beelden worden geanalyseerd om numerieke metingen te verkrijgen.</td>
+</tr>
+<tr class="odd">
+<td>3D-rendering</td>
+<td>Visuele weergave van driedimensionale data als een herkenbaar ruimtelijk beeld.</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="college-2" class="level2">
+<h2 class="anchored" data-anchor-id="college-2">Videocollege 2 · Beeld en camera als matrix</h2>
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/inhrgnOzQwg" title="Videocollege 2: Beeld en camera als matrix" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
+</div>
+<p><a href="https://youtu.be/inhrgnOzQwg">Bekijk college 2 op YouTube</a></p>
+<section id="samenvatting-2" class="level3">
+<h3 class="anchored" data-anchor-id="samenvatting-2">Samenvatting</h3>
+<p>Een digitaal beeld is een tweedimensionaal raster van getallen. In een 8-bits grijswaardenbeeld zijn 0 de minimale en 255 de maximale waarde. Een camera heeft een sensor, die ook uit een raster bestaat. Elk element meet de hoeveelheid licht die erop valt. Bij een kleurencamera meten sensorelementen rood, groen of blauw licht, waaruit de camera een kleurenbeeld samenstelt.</p>
+<p><strong>Sleutelbegrippen</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>Definitie</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Matrix (beeld)</td>
+<td>Tweedimensionaal raster van getallen dat een digitaal beeld representeert.</td>
+</tr>
+<tr class="even">
+<td>Grijswaarde</td>
+<td>Numerieke waarde (0–255) die de helderheid van één pixel aangeeft.</td>
+</tr>
+<tr class="odd">
+<td>ImageJ / Fiji</td>
+<td>Softwarepakket voor beeldbewerking en -analyse, veelgebruikt in wetenschappelijk onderzoek.</td>
+</tr>
+<tr class="even">
+<td>Lichtgevoelige chip</td>
+<td>Elektronische sensor in een digitale camera die licht omzet in elektrische signalen.</td>
+</tr>
+<tr class="odd">
+<td>Kleurencamera</td>
+<td>Camera waarvan de sensorpixels selectief gevoelig zijn voor rood, groen of blauw licht.</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="college-3" class="level2">
+<h2 class="anchored" data-anchor-id="college-3">Videocollege 3 · Bits, bytes en bitdiepte</h2>
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/nontXDkUUXg" title="Videocollege 3: Bits, bytes en bitdiepte" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
+</div>
+<p><a href="https://youtu.be/nontXDkUUXg">Bekijk college 3 op YouTube</a></p>
+<section id="samenvatting-3" class="level3">
+<h3 class="anchored" data-anchor-id="samenvatting-3">Samenvatting</h3>
+<p>Een bit heeft de waarde 0 of 1. In een byte hebben de acht bitposities elk een eigen gewicht, van 2⁰ tot 2⁷. Tel de gewichten van de bits die op 1 staan bij elkaar op. Staan alleen de bits met gewichten 2, 4, 32 en 64 aan, dan is de waarde 102. Een byte kan zo alle gehele getallen van 0 tot en met 255 opslaan. De bitdiepte bepaalt hoeveel intensiteitsniveaus een camera per pixel kan vastleggen: 8 bit geeft 256 niveaus, 12 bit 4096 en 16 bit 65.536.</p>
+<p><strong>Sleutelbegrippen</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>Definitie</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bit</td>
+<td>Kleinste eenheid van digitale informatie; kan de waarde 0 of 1 aannemen.</td>
+</tr>
+<tr class="even">
+<td>Byte</td>
+<td>Groep van 8 bits; kan gehele getallen van 0 t/m 255 coderen.</td>
+</tr>
+<tr class="odd">
+<td>Binaire codering</td>
+<td>Systeem waarbij getallen worden uitgedrukt als combinaties van nullen en enen.</td>
+</tr>
+<tr class="even">
+<td>Bitdiepte</td>
+<td>Het aantal bits per pixel; bepaalt het aantal onderscheidbare intensiteitsniveaus.</td>
+</tr>
+<tr class="odd">
+<td>Grijsniveau</td>
+<td>Eén van de mogelijke intensiteitswaarden die een pixel in een grijswaardenbeeld kan hebben.</td>
+</tr>
+<tr class="even">
+<td>8-bit beeld</td>
+<td>Beeld waarbij elke pixel een waarde tussen 0 (zwart) en 255 (wit) heeft.</td>
+</tr>
+<tr class="odd">
+<td>16-bit beeld</td>
+<td>Beeld met 65.536 mogelijke grijswaarden per pixel; gebruikt in wetenschappelijke imaging methods.</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="college-4" class="level2">
+<h2 class="anchored" data-anchor-id="college-4">Videocollege 4 · Histogram, helderheid en contrast</h2>
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/NgpDRvWMm4w" title="Videocollege 4: Histogram, helderheid en contrast" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
+</div>
+<p><a href="https://youtu.be/NgpDRvWMm4w">Bekijk college 4 op YouTube</a></p>
+<section id="samenvatting-4" class="level3">
+<h3 class="anchored" data-anchor-id="samenvatting-4">Samenvatting</h3>
+<p>Een histogram laat zien hoeveel pixels elke grijswaarde hebben. De x-as geeft de grijswaarden aan, de y-as het aantal pixels. Een hoge piek bij 0 kan wijzen op een hoge bijdrage van donkere achtergrond. Met <em>Brightness &amp; Contrast</em> pas je het weergavebereik aan zonder de pixelwaarden te wijzigen. Een donkere opname kun je lichter weergeven als de verschillen nog zijn gemeten. Pas helderheid en contrast toe op het hele beeld.</p>
+<p><strong>Sleutelbegrippen</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>Definitie</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Histogram</td>
+<td>Grafiek die de verdeling van pixelwaardes in een beeld weergeeft.</td>
+</tr>
+<tr class="even">
+<td>Dynamisch bereik</td>
+<td>Het verschil tussen de laagste en hoogste pixelwaarde die daadwerkelijk voorkomen in een beeld.</td>
+</tr>
+<tr class="odd">
+<td>Modus</td>
+<td>De meest voorkomende waarde in een verdeling; in een fluorescentiebeeld vaak de achtergrondwaarde.</td>
+</tr>
+<tr class="even">
+<td>Brightness &amp; Contrast (B&amp;C)</td>
+<td>Weergavefunctie in ImageJ die de mapping van pixelwaardes naar schermkleuren aanpast zonder de data te wijzigen.</td>
+</tr>
+<tr class="odd">
+<td>Saturatie (overbelichting)</td>
+<td>Toestand waarbij pixelwaardes de maximale waarde bereiken en structuurinformatie verloren gaat.</td>
+</tr>
+<tr class="even">
+<td>Belichtingstijd</td>
+<td>Tijdsduur gedurende welke de sensor licht opvangt; bepaalt mede de helderheid van het opgenomen beeld.</td>
+</tr>
+<tr class="odd">
+<td>Niet-destructieve bewerking</td>
+<td>Bewerking die de originele pixeldata niet wijzigt (bijv. B&amp;C aanpassing).</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="college-5" class="level2">
+<h2 class="anchored" data-anchor-id="college-5">Videocollege 5 · Aan de slag met ImageJ (Fiji)</h2>
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/rt8IH5l38lI" title="Videocollege 5: Aan de slag met ImageJ (Fiji)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
+</div>
+<p><a href="https://youtu.be/rt8IH5l38lI">Bekijk college 5 op YouTube</a></p>
+<section id="samenvatting-5" class="level3">
+<h3 class="anchored" data-anchor-id="samenvatting-5">Samenvatting</h3>
+<p>In ImageJ/FIJI kun je beelden openen en weergeven. In het beeldvenster zie je de bitdiepte en de afmetingen; bij een kalibratie staan die ook in de gebruikte units (in microscopie is dat vaak micrometer).</p>
+<p><strong>Sleutelbegrippen</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>Definitie</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kalibratie</td>
+<td>Handeling waardoor de afmetingen ook in een eenheid zoals micrometers worden weergegeven.</td>
+</tr>
+<tr class="even">
+<td>TIFF</td>
+<td>Bestandsformaat voor het opslaan van afbeeldingen zonder verlies van informatie.</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="quiz-deel-1" class="level2">
+<h2 class="anchored" data-anchor-id="quiz-deel-1">Test je kennis</h2>
+<p>De onderstaande vragen zijn bedoeld om je kennis te testen, en worden niet beoordeeld. Kies het juiste antwoord. Je krijgt feedback per vraag en kunt zo vaak kiezen als je wilt.</p>
+<noscript><p>Schakel JavaScript in om de quiz te maken.</p></noscript>
+<div class="course-quiz" hidden="">
+<fieldset class="quiz-question" data-answer="A">
+  <legend><strong>Vraag 1.</strong> Waarom voegen onderzoekers grafieken toe aan microscopiebeelden waarop al een verschil zichtbaar is?</legend>
+  <label><input type="radio" name="vraag-1" value="A"> <span>A. Om met metingen te laten zien hoe groot het verschil is of hoe vaak het voorkomt.</span></label>
+  <label><input type="radio" name="vraag-1" value="B"> <span>B. Om de voorbeelden te selecteren waarop het verschil het duidelijkst te zien is.</span></label>
+  <label><input type="radio" name="vraag-1" value="C"> <span>C. Om met een grotere weergave details zichtbaar te maken die anders verloren gaan.</span></label>
+  <label><input type="radio" name="vraag-1" value="D"> <span>D. Om te laten zien hoeveel opnamen nodig waren om het verschil voor het eerst te zien.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Met kwantificatie kunnen onderzoekers bijvoorbeeld laten zien bij welk percentage van de gemeten cellen een bepaald patroon voorkomt. <a href="https://youtu.be/LtfEUUmN0Hw?t=435">Videocollege 1, 07:15–08:04</a>.</span></p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="B">
+  <legend><strong>Vraag 2.</strong> Waarom kan een byte verschillende getallen voorstellen, terwijl op iedere plek alleen een 0 of 1 staat?</legend>
+  <label><input type="radio" name="vraag-2" value="A"> <span>A. De computer telt hoeveel enen in het patroon staan.</span></label>
+  <label><input type="radio" name="vraag-2" value="B"> <span>B. Elke plek heeft een eigen gewicht dat alleen bij een 1 meetelt.</span></label>
+  <label><input type="radio" name="vraag-2" value="C"> <span>C. De computer telt het aantal overgangen tussen 0 en 1.</span></label>
+  <label><input type="radio" name="vraag-2" value="D"> <span>D. Elke groep opeenvolgende enen krijgt hetzelfde vaste gewicht.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Elke bitpositie staat voor een andere macht van twee en de waarden van de actieve posities worden opgeteld. <a href="https://youtu.be/nontXDkUUXg?t=75">Videocollege 3, 01:15–02:17</a>.</span></p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="C">
+  <legend><strong>Vraag 3.</strong> In een byte staan alleen de bits met gewichten 32 en 4 aan. Een student zet het bit met gewicht 4 uit en dat met gewicht 8 aan. Wat is de nieuwe waarde?</legend>
+  <label><input type="radio" name="vraag-3" value="A"> <span>A. 36</span></label>
+  <label><input type="radio" name="vraag-3" value="B"> <span>B. 44</span></label>
+  <label><input type="radio" name="vraag-3" value="C"> <span>C. 40</span></label>
+  <label><input type="radio" name="vraag-3" value="D"> <span>D. 12</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Na de wijziging tellen alleen de gewichten 32 en 8 mee, samen 40. <a href="https://youtu.be/nontXDkUUXg?t=108">Videocollege 3, 01:48–02:17</a>.</span></p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="A">
+  <legend><strong>Vraag 4.</strong> Wat kan een opname met een hogere bitdiepte vastleggen als raster en belichting gelijk blijven?</legend>
+  <label><input type="radio" name="vraag-4" value="A"> <span>A. Meer verschillende intensiteitsniveaus op dezelfde pixelposities.</span></label>
+  <label><input type="radio" name="vraag-4" value="B"> <span>B. Meer pixelposities met hetzelfde aantal intensiteitsniveaus.</span></label>
+  <label><input type="radio" name="vraag-4" value="C"> <span>C. Meer kleurkanalen met hetzelfde aantal intensiteitsniveaus.</span></label>
+  <label><input type="radio" name="vraag-4" value="D"> <span>D. Meer licht per sensorelement met hetzelfde aantal intensiteitsniveaus.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Meer bits per waarde geven meer mogelijke codes voor de gemeten intensiteit. <a href="https://youtu.be/nontXDkUUXg?t=220">Videocollege 3, 03:40–04:13</a>.</span></p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="D">
+  <legend><strong>Vraag 5.</strong> In een beeldhistogram is de balk bij grijswaarde 40 hoger dan die bij 200. Wat geeft dat aan?</legend>
+  <label><input type="radio" name="vraag-5" value="A"> <span>A. De pixels met waarde 40 liggen dichter bij elkaar.</span></label>
+  <label><input type="radio" name="vraag-5" value="B"> <span>B. De pixels met waarde 40 beslaan een groter helderheidsbereik.</span></label>
+  <label><input type="radio" name="vraag-5" value="C"> <span>C. De pixels met waarde 40 liggen vaker aan de rand van het beeld.</span></label>
+  <label><input type="radio" name="vraag-5" value="D"> <span>D. De pixels met waarde 40 komen vaker voor.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">De hoogte van een balk geeft aan hoeveel pixels de bijbehorende grijswaarde hebben. <a href="https://youtu.be/NgpDRvWMm4w?t=15">Videocollege 4, 00:15–00:52</a>.</span></p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="A">
+  <legend><strong>Vraag 6.</strong> Een student wil details in celkernen beoordelen. In een korte opname zijn de kernen donker, maar variëren de pixelwaarden nog. In een lange opname zijn de kernen grotendeels verzadigd. Welke keuze is het best als opnieuw opnemen niet kan?</legend>
+  <label><input type="radio" name="vraag-6" value="A"> <span>A. Gebruik de korte opname en pas het weergavebereik aan voor het hele beeld.</span></label>
+  <label><input type="radio" name="vraag-6" value="B"> <span>B. Gebruik de lange opname en verlaag de helderheid van het hele beeld.</span></label>
+  <label><input type="radio" name="vraag-6" value="C"> <span>C. Gebruik de lange opname en vergroot het contrast uitsluitend binnen de kernen.</span></label>
+  <label><input type="radio" name="vraag-6" value="D"> <span>D. Middel de opnamen zodat de verzadigde pixels hun oorspronkelijke verschillen terugkrijgen.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">In de korte opname zijn de verschillen nog gemeten, terwijl aanpassing van de weergave geen details kan terughalen die bij de lange opname door verzadiging verloren gingen. <a href="https://youtu.be/NgpDRvWMm4w?t=387">Videocollege 4, 06:27–06:48 en 08:08–08:16</a>.</span></p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="B">
+  <legend><strong>Vraag 7.</strong> Twee afbeeldingen hebben dezelfde afmetingen in pixels. Waarom toont het ene afbeeldingsvenster in Fiji ook afmetingen in micrometers en het andere niet?</legend>
+  <label><input type="radio" name="vraag-7" value="A"> <span>A. Alleen de eerste afbeelding is verder ingezoomd.</span></label>
+  <label><input type="radio" name="vraag-7" value="B"> <span>B. Alleen de eerste afbeelding heeft een ruimtelijke kalibratie in die eenheid.</span></label>
+  <label><input type="radio" name="vraag-7" value="C"> <span>C. Alleen de eerste afbeelding heeft een hogere bitdiepte.</span></label>
+  <label><input type="radio" name="vraag-7" value="D"> <span>D. Alleen de eerste afbeelding is geopend via het bestandsmenu.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Bij een kalibratie in micrometers kan Fiji naast het aantal pixels ook de afmetingen in die eenheid tonen. <a href="https://youtu.be/rt8IH5l38lI?t=45">Videocollege 5, 00:45–01:07</a>.</span></p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="C">
+  <legend><strong>Vraag 8.</strong> Na de eerste bewerking is een student tevreden met het resultaat. De student wil twee varianten van de tweede bewerking uitproberen. Hoe zorgt de student ervoor dat beide varianten vanuit precies hetzelfde tussenresultaat beginnen?</legend>
+  <label><input type="radio" name="vraag-8" value="A"> <span>A. Voer beide varianten na elkaar uit op dezelfde afbeelding en bewaar het eindresultaat.</span></label>
+  <label><input type="radio" name="vraag-8" value="B"> <span>B. Kopieer het oorspronkelijke beeld voor de ene variant en gebruik de bewerkte afbeelding voor de andere.</span></label>
+  <label><input type="radio" name="vraag-8" value="C"> <span>C. Maak van de huidige afbeelding voor elke variant een kopie en bewerk die kopieën apart.</span></label>
+  <label><input type="radio" name="vraag-8" value="D"> <span>D. Voer de eerste variant uit op de huidige afbeelding en kopieer het resultaat voor de andere variant.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Door de afbeelding na de eerste bewerking te dupliceren, geef je beide varianten hetzelfde uitgangspunt zonder afhankelijk te zijn van <code>Undo</code>. <a href="https://youtu.be/rt8IH5l38lI?t=184">Videocollege 5, 03:04–03:13 en 03:31–03:54</a>.</span></p>
+</fieldset>
+</div>
+<script src="quiz.js" defer=""></script>
+<p><a href="./deel-2.html">Verder naar colleges 6–10</a></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Gekopieerd!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Gekopieerd!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/joachimgoedhart\.github\.io\/imagej-course\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
