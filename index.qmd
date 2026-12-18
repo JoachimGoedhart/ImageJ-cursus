@@ -26,7 +26,7 @@ Na de quiz: [praktijkopdrachten 15–21](opdrachten-deel-3.qmd)
 
 Voor het bewerken van de beelden gebruiken we FIJI / ImageJ. Dit freeware pakket is te vinden via deze link: <https://fiji.sc>
 
-Indien FIJI niet werkt (op windows kun je de melding krijgen "Gecomprimeerde map is ongeldig") gebruik dan ImageJ: <http://imagej.nih.gov/ij/download.html>
+Indien FIJI niet werkt (op windows kun je de melding krijgen "Gecomprimeerde map is ongeldig") gebruik dan ImageJ: <https://imagej.net/ij/download.html>
 
 (Er zijn meerdere versies. Indien er één niet werkt, kun je de andere proberen). Als laatste alternatief kun je het programma ook in een browser (Chrome of Firefox) gebruiken (mogelijk mist deze versie functionaliteit): <https://ij.imjoy.io/>
 

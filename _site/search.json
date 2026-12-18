@@ -242,6 +242,6 @@
     "href": "index.html#installatie-imagejfiji",
     "title": "Cursus digitale beeldanalyse met ImageJ/FIJI",
     "section": "Installatie ImageJ/FIJI",
-    "text": "Installatie ImageJ/FIJI\nVoor het bewerken van de beelden gebruiken we FIJI / ImageJ. Dit freeware pakket is te vinden via deze link: https://fiji.sc\nIndien FIJI niet werkt (op windows kun je de melding krijgen “Gecomprimeerde map is ongeldig”) gebruik dan ImageJ: http://imagej.nih.gov/ij/download.html\n(Er zijn meerdere versies. Indien er één niet werkt, kun je de andere proberen). Als laatste alternatief kun je het programma ook in een browser (Chrome of Firefox) gebruiken (mogelijk mist deze versie functionaliteit): https://ij.imjoy.io/"
+    "text": "Installatie ImageJ/FIJI\nVoor het bewerken van de beelden gebruiken we FIJI / ImageJ. Dit freeware pakket is te vinden via deze link: https://fiji.sc\nIndien FIJI niet werkt (op windows kun je de melding krijgen “Gecomprimeerde map is ongeldig”) gebruik dan ImageJ: https://imagej.net/ij/download.html\n(Er zijn meerdere versies. Indien er één niet werkt, kun je de andere proberen). Als laatste alternatief kun je het programma ook in een browser (Chrome of Firefox) gebruiken (mogelijk mist deze versie functionaliteit): https://ij.imjoy.io/"
   }
 ]
