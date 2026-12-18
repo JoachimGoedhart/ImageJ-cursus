@@ -86,12 +86,20 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./deel-1.html"> 
 <span class="menu-text">Deel 1</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./deel-2.html" aria-current="page"> 
 <span class="menu-text">Deel 2</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./deel-3.html"> 
+<span class="menu-text">Deel 3</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -111,9 +119,7 @@ ul.task-list li input[type="checkbox"] {
   <ul class="collapse">
   <li><a href="#college-6" id="toc-college-6" class="nav-link active" data-scroll-target="#college-6">Videocollege 6 · Kleur, RGB en overlays</a></li>
   <li><a href="#college-7" id="toc-college-7" class="nav-link" data-scroll-target="#college-7">Videocollege 7 · Valse kleuren en lookup tables (LUTs)</a></li>
-  <li><a href="#college-8" id="toc-college-8" class="nav-link" data-scroll-target="#college-8">Videocollege 8 · Rekenen met beelden</a></li>
-  <li><a href="#college-9" id="toc-college-9" class="nav-link" data-scroll-target="#college-9">Videocollege 9 · Filters</a></li>
-  <li><a href="#college-10" id="toc-college-10" class="nav-link" data-scroll-target="#college-10">Videocollege 10 · Segmentatie en deeltjesanalyse</a></li>
+  <li><a href="#college-8" id="toc-college-8" class="nav-link" data-scroll-target="#college-8">Videocollege 8 · Microscopiebeelden publiceren</a></li>
   </ul>
 </nav>
     </div>
@@ -192,10 +198,11 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Magenta</td>
-<td>Mengkleur van rood en blauw (RGB: 255, 0, 255); in colocalisatie-overlays gebruikt als alternatief voor rood, ook zichtbaar voor kleurblinden.</td>
+<td>Mengkleur van rood en blauw (RGB: 255, 0, 255); in colocalisatie-overlays gebruikt als alternatief voor rood, zodat de kleur wit bij overlap zichtbaar wordt. Dit is ook zichtbaar voor kleurenblinden.</td>
 </tr>
 </tbody>
 </table>
+<p><strong>Interactief voorbeeld:</strong> Open <a href="apps/RGB.html">RGB-kleuren mengen</a>. Zet rood op 255 en blauw op 0. Schuif groen langzaam van 0 naar 255. Welke kleur zie je aan het eind?</p>
 </section>
 </section>
 <section id="college-7" class="level2">
@@ -250,15 +257,14 @@ ul.task-list li input[type="checkbox"] {
 </section>
 </section>
 <section id="college-8" class="level2">
-<h2 class="anchored" data-anchor-id="college-8">Videocollege 8 · Rekenen met beelden</h2>
-<p><strong>Duur:</strong> 6:25</p>
+<h2 class="anchored" data-anchor-id="college-8">Videocollege 8 · Microscopiebeelden publiceren</h2>
 <div class="ratio ratio-16x9 course-video">
-  <iframe src="https://www.youtube-nocookie.com/embed/NUh0E7gYFaI" title="Videocollege 8: Rekenen met beelden" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/B6QZck0vG0k" title="Videocollege 8: Microscopiebeelden publiceren" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
 </div>
-<p><a href="https://youtu.be/NUh0E7gYFaI">Bekijk college 8 op YouTube</a></p>
+<p><a href="https://youtu.be/B6QZck0vG0k">Bekijk college 8 op YouTube</a></p>
 <section id="samenvatting-8" class="level3">
 <h3 class="anchored" data-anchor-id="samenvatting-8">Samenvatting</h3>
-<p>Je kunt een constante achtergrondwaarde aflezen uit het histogram en deze waarde van alle individuele pixels aftrekken. Zet een 8-bits beeld vóór een deling om naar een 32-bits beeld om cijfers achter de komma te behouden. Met de <code>Image Calculator</code> kun je berekeningen met twee beelden uitvoeren. Bij flatfield-correctie deel je het meetbeeld door een referentieopname van een homogeen fluorescerend monster. Zo kun je gelijke signalen in het midden en aan de rand van het beeld beter vergelijken.</p>
+<p>Toon bij meetresultaten representatieve opnamen en markeer in het overzicht waar een uitvergroting vandaan komt. Scheid afzonderlijke opnamen met witruimte en lijn ze uit. Gebruik dezelfde helderheids- en contrastinstellingen als je intensiteiten wilt vergelijken. Toon losse kanalen in grijswaarden en kies voor een overlay bijvoorbeeld magenta en groen. Panelen met dezelfde vergroting kunnen een schaalbalk delen; een uitvergroting krijgt een eigen schaalbalk. Houd labels leesbaar en sla de gelabelde versie apart van het ruwe beeld op.</p>
 <p><strong>Sleutelbegrippen</strong></p>
 <table class="caption-top table">
 <colgroup>
@@ -273,150 +279,20 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Achtergrondcorrectie</td>
-<td>Het aftrekken van de achtergrondwaarde van alle pixels om het signaal te corrigeren voor een offset.</td>
+<td>Representatief beeld</td>
+<td>Opname die laat zien wat kenmerkend is voor het preparaat of de gemeten groep.</td>
 </tr>
 <tr class="even">
-<td>Integer</td>
-<td>Geheel getal; het standaard datatype in 8-bit en 16-bit beelden.</td>
+<td>Overlay</td>
+<td>Gecombineerde weergave van beelden waarin kleuren de kanalen van elkaar onderscheiden.</td>
 </tr>
 <tr class="odd">
-<td>Float (32-bit)</td>
-<td>Zwevendekommagetal; gebruikt als berekeningen decimale resultaten opleveren.</td>
+<td>Schaalbalk / scalebar</td>
+<td>Balk die aangeeft met welke werkelijke lengte een afstand in het beeld overeenkomt.</td>
 </tr>
 <tr class="even">
-<td>Math (Process &gt; Math)</td>
-<td>ImageJ-functie voor het toepassen van een wiskundige bewerking op elke pixel afzonderlijk.</td>
-</tr>
-<tr class="odd">
-<td>Flatfield-correctie</td>
-<td>Deling van een meetbeeld door een referentiebeeld van een homogene oplossing om inhomogene belichting te compenseren.</td>
-</tr>
-<tr class="even">
-<td>Belichtingsprofiel</td>
-<td>Ruimtelijke verdeling van lichtintensiteit over het beeldveld van een microscoop; idealiter uniform.</td>
-</tr>
-<tr class="odd">
-<td>Image Calculator (Process &gt; Image Calculator)</td>
-<td>ImageJ-functie voor rekenkundige bewerkingen waarbij twee beelden als invoer worden gebruikt.</td>
-</tr>
-</tbody>
-</table>
-</section>
-</section>
-<section id="college-9" class="level2">
-<h2 class="anchored" data-anchor-id="college-9">Videocollege 9 · Filters</h2>
-<p><strong>Duur:</strong> 9:22</p>
-<div class="ratio ratio-16x9 course-video">
-  <iframe src="https://www.youtube-nocookie.com/embed/xX1huuVnHQk" title="Videocollege 9: Filters" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
-</div>
-<p><a href="https://youtu.be/xX1huuVnHQk">Bekijk college 9 op YouTube</a></p>
-<section id="samenvatting-9" class="level3">
-<h3 class="anchored" data-anchor-id="samenvatting-9">Samenvatting</h3>
-<p>Een “smooth” filter vervangt elke pixelwaarde door het gemiddelde in een klein venster, bijvoorbeeld van 3 × 3 pixels. Een Gauss filter laat pixels dicht bij het midden zwaarder meetellen. Beide verminderen ruis, en reduceren scherpe overgangen. Een “sharpen” filter geeft de middelste pixel een positief gewicht en de buren negatieve gewichten. Dat versterkt randen, maar ook ruis. Een mediaanfilter gebruikt de middelste waarde uit de gesorteerde pixelwaarden in het venster en vermindert ruis terwijl randen grotendeels behouden blijven.</p>
-<p><strong>Sleutelbegrippen</strong></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Term</th>
-<th>Definitie</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Filter (beeldbewerking)</td>
-<td>Een matrix van gewichten die over een beeld wordt geschoven om per pixel een nieuwe waarde te berekenen.</td>
-</tr>
-<tr class="even">
-<td>Smooth filter</td>
-<td>Filter dat pixelwaardes middelt met hun buren; vermindert ruis maar verlaagt ook de scherpte.</td>
-</tr>
-<tr class="odd">
-<td>Gauss filter</td>
-<td>Smooth-filter waarbij de bijdrage van buurpixels afneemt met de afstand tot het centrale pixel (Gaussverdeling).</td>
-</tr>
-<tr class="even">
-<td>Ruis</td>
-<td>Willekeurige variatie in pixelwaardes die niet afkomstig is van het biologische signaal.</td>
-</tr>
-<tr class="odd">
-<td>Sharpen filter</td>
-<td>Filter dat randen versterkt door het centrale pixel positief en buurpixels negatief te wegen.</td>
-</tr>
-<tr class="even">
-<td>Median filter</td>
-<td>Filter dat de mediaanwaarde van buurpixels terugplaatst; verwijdert ruis zonder scherpe randen sterk aan te tasten.</td>
-</tr>
-</tbody>
-</table>
-</section>
-</section>
-<section id="college-10" class="level2">
-<h2 class="anchored" data-anchor-id="college-10">Videocollege 10 · Segmentatie en deeltjesanalyse</h2>
-<p><strong>Duur:</strong> 11:51</p>
-<div class="ratio ratio-16x9 course-video">
-  <iframe src="https://www.youtube-nocookie.com/embed/KRrMwdwlKGg" title="Videocollege 10: Segmentatie en deeltjesanalyse" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
-</div>
-<p><a href="https://youtu.be/KRrMwdwlKGg">Bekijk college 10 op YouTube</a></p>
-<section id="samenvatting-10" class="level3">
-<h3 class="anchored" data-anchor-id="samenvatting-10">Samenvatting</h3>
-<p>Bij segmentatie scheid je objecten van de achtergrond door een drempelwaarde te definieren. Een te lage drempel kan objecten laten samenvloeien, terwijl een te hoge drempel objecten kan laten verdwijnen. In het binaire masker kun je objecten verkleinen met <em>Erode</em>, vergroten met <em>Dilate</em> of van elkaar scheiden met <em>Watershed</em>. Met <code>Analyze Particles</code> herken je afzonderlijke objecten en sla je ze desgewenst op als ROIs. Je kunt kleine objecten uitsluiten op basis van hun oppervlakte. Met de ROIs kun je de oppervlakte of de gemiddelde grijswaarde in het oorspronkelijke beeld meten. Daarnaast kun je de vorm van de ROIs meten.</p>
-<p><strong>Sleutelbegrippen</strong></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Term</th>
-<th>Definitie</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Segmentatie</td>
-<td>Het opdelen van een beeld in voorgrond (objecten) en achtergrond op basis van pixelwaardes.</td>
-</tr>
-<tr class="even">
-<td>Threshold (drempelwaarde)</td>
-<td>Grenswaarde waarboven pixels als voorgrond worden beschouwd en waaronder als achtergrond.</td>
-</tr>
-<tr class="odd">
-<td>Binair beeld</td>
-<td>Beeld met slechts twee pixelwaardes: 0 en 1 of 255.</td>
-</tr>
-<tr class="even">
-<td>Erode</td>
-<td>Filter voor binaire beelden die de buitenste pixellaag van objecten verwijdert; maakt objecten kleiner.</td>
-</tr>
-<tr class="odd">
-<td>Dilate</td>
-<td>Filter voor binaire beelden die een pixellaag aan de rand van objecten toevoegt; maakt objecten groter.</td>
-</tr>
-<tr class="even">
-<td>Watershed</td>
-<td>Filter die aaneengesloten objecten met een insnoering van elkaar scheidt; essentieel bij overlappende kernen.</td>
-</tr>
-<tr class="odd">
-<td>Analyze Particles</td>
-<td>ImageJ-functie die afzonderlijke objecten in een binair beeld identificeert en meet.</td>
-</tr>
-<tr class="even">
-<td>ROI (Region of Interest)</td>
-<td>Afgebakend gebied in een beeld waarop een meting wordt uitgevoerd.</td>
-</tr>
-<tr class="odd">
-<td>ROI Manager</td>
-<td>ImageJ-venster waarin alle geïdentificeerde ROI’s worden opgeslagen en beheerd.</td>
-</tr>
-<tr class="even">
-<td>Set Measurements</td>
-<td>ImageJ-instelling waarmee wordt bepaald welke parameters (bijv. oppervlakte, gemiddelde intensiteit) worden gemeten.</td>
+<td>Annotatie</td>
+<td>Label, pijl of andere markering die aangeeft wat of waar de lezer moet kijken.</td>
 </tr>
 </tbody>
 </table>

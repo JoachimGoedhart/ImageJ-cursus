@@ -1,0 +1,130 @@
+---
+title: "Videocolleges Deel 3"
+toc: true
+toc-depth: 2
+---
+
+## Videocollege 9 · Rekenen met beelden {#college-9}
+
+**Duur:** 6:25
+
+```{=html}
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/NUh0E7gYFaI" title="Videocollege 9: Rekenen met beelden"
+    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
+```
+
+[Bekijk college 9 op YouTube](https://youtu.be/NUh0E7gYFaI)
+
+### Samenvatting {#samenvatting-9}
+
+Je kunt een constante achtergrondwaarde aflezen uit het histogram en deze waarde van alle individuele pixels aftrekken. Zet een 8-bits beeld vóór een deling om naar een 32-bits beeld om cijfers achter de komma te behouden. Met de `Image Calculator` kun je berekeningen met twee beelden uitvoeren. Bij flatfield-correctie deel je het meetbeeld door een referentieopname van een homogeen fluorescerend monster. Zo kun je gelijke signalen in het midden en aan de rand van het beeld beter vergelijken.
+
+**Sleutelbegrippen**
+
+| Term | Definitie |
+|------------------------------------|------------------------------------|
+| Achtergrondcorrectie | Het aftrekken van de achtergrondwaarde van alle pixels om het signaal te corrigeren voor een offset. |
+| Integer | Geheel getal; het standaard datatype in 8-bit en 16-bit beelden. |
+| Float (32-bit) | Zwevendekommagetal; gebruikt als berekeningen decimale resultaten opleveren. |
+| Math (Process \> Math) | ImageJ-functie voor het toepassen van een wiskundige bewerking op elke pixel afzonderlijk. |
+| Flatfield-correctie | Deling van een meetbeeld door een referentiebeeld van een homogene oplossing om inhomogene belichting te compenseren. |
+| Belichtingsprofiel | Ruimtelijke verdeling van lichtintensiteit over het beeldveld van een microscoop; idealiter uniform. |
+| Image Calculator (Process \> Image Calculator) | ImageJ-functie voor rekenkundige bewerkingen waarbij twee beelden als invoer worden gebruikt. |
+
+## Videocollege 10 · Filters {#college-10}
+
+**Duur:** 9:22
+
+```{=html}
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/xX1huuVnHQk" title="Videocollege 10: Filters"
+    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
+```
+
+[Bekijk college 10 op YouTube](https://youtu.be/xX1huuVnHQk)
+
+### Samenvatting {#samenvatting-10}
+
+Een "smooth" filter vervangt elke pixelwaarde door het gemiddelde in een klein venster, bijvoorbeeld van 3 × 3 pixels. Een Gauss filter laat pixels dicht bij het midden zwaarder meetellen. Beide verminderen ruis, en reduceren scherpe overgangen. Een "sharpen" filter geeft de middelste pixel een positief gewicht en de buren negatieve gewichten. Dat versterkt randen, maar ook ruis. Een mediaanfilter gebruikt de middelste waarde uit de gesorteerde pixelwaarden in het venster en vermindert ruis terwijl randen grotendeels behouden blijven.
+
+**Sleutelbegrippen**
+
+| Term | Definitie |
+|------------------------------------|------------------------------------|
+| Filter (beeldbewerking) | Een matrix van gewichten die over een beeld wordt geschoven om per pixel een nieuwe waarde te berekenen. |
+| Smooth filter | Filter dat pixelwaardes middelt met hun buren; vermindert ruis maar verlaagt ook de scherpte. |
+| Gauss filter | Smooth-filter waarbij de bijdrage van buurpixels afneemt met de afstand tot het centrale pixel (Gaussverdeling). |
+| Ruis | Willekeurige variatie in pixelwaardes die niet afkomstig is van het biologische signaal. |
+| Sharpen filter | Filter dat randen versterkt door het centrale pixel positief en buurpixels negatief te wegen. |
+| Median filter | Filter dat de mediaanwaarde van buurpixels terugplaatst; verwijdert ruis zonder scherpe randen sterk aan te tasten. |
+
+## Videocollege 11 · Segmentatie en deeltjesanalyse {#college-11}
+
+**Duur:** 11:51
+
+```{=html}
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/KRrMwdwlKGg" title="Videocollege 11: Segmentatie en deeltjesanalyse"
+    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
+```
+
+[Bekijk college 11 op YouTube](https://youtu.be/KRrMwdwlKGg)
+
+### Samenvatting {#samenvatting-11}
+
+Bij segmentatie scheid je objecten van de achtergrond door een drempelwaarde te definieren. Een te lage drempel kan objecten laten samenvloeien, terwijl een te hoge drempel objecten kan laten verdwijnen. In het binaire masker kun je objecten verkleinen met *Erode*, vergroten met *Dilate* of van elkaar scheiden met *Watershed*. Met `Analyze Particles` herken je afzonderlijke objecten en sla je ze desgewenst op als ROIs. Je kunt kleine objecten uitsluiten op basis van hun oppervlakte. Met de ROIs kun je de oppervlakte of de gemiddelde grijswaarde in het oorspronkelijke beeld meten. Daarnaast kun je de vorm van de ROIs meten.
+
+**Sleutelbegrippen**
+
+| Term | Definitie |
+|------------------------------------|------------------------------------|
+| Segmentatie | Het opdelen van een beeld in voorgrond (objecten) en achtergrond op basis van pixelwaardes. |
+| Threshold (drempelwaarde) | Grenswaarde waarboven pixels als voorgrond worden beschouwd en waaronder als achtergrond. |
+| Binair beeld | Beeld met slechts twee pixelwaardes: 0 en 1 of 255. |
+| Erode | Filter voor binaire beelden die de buitenste pixellaag aan de rand van objecten verwijdert; maakt objecten kleiner. |
+| Dilate | Filter voor binaire beelden die een pixellaag aan de rand van objecten toevoegt; maakt objecten groter. |
+| Watershed | Filter die aaneengesloten objecten met een insnoering van elkaar scheidt; essentieel bij overlappende kernen. |
+| Analyze Particles | ImageJ-functie die afzonderlijke objecten in een binair beeld identificeert en meet. |
+| ROI (Region of Interest) | Afgebakend gebied in een beeld waarop een meting wordt uitgevoerd. |
+| ROI Manager | ImageJ-venster waarin alle geïdentificeerde ROI's worden opgeslagen en beheerd. |
+| Set Measurements | ImageJ-instelling waarmee wordt bepaald welke parameters (bijv. oppervlakte, gemiddelde intensiteit) worden gemeten. |
+
+## Videocollege 12 · De macrorecorder in Fiji {#college-12}
+
+**Gesproken taal:** Engels.
+
+```{=html}
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/QpqxFJYIe7Q" title="Videocollege 12: De macrorecorder in Fiji"
+    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
+```
+
+[Bekijk college 12 op YouTube](https://youtu.be/QpqxFJYIe7Q)
+
+### Samenvatting {#samenvatting-12}
+
+De macrorecorder zet handelingen in Fiji om in bewerkbare tekst. In het college neem je een reeks stappen voor kernsegmentatie op, verwijder je overbodige proefstappen en controleer je het resultaat door de macro opnieuw uit te voeren op het oorspronkelijke beeld. Met **Process \> Batch \> Macro** voer je de macro uit op meerdere opnamen. Kies een aparte uitvoermap om de ruwe en bewerkte beelden gescheiden te houden. Controleer na afloop of de uitvoerbestanden er zijn en of de segmentatie is gelukt.
+
+**Sleutelbegrippen**
+
+| Term | Definitie |
+|------------------------------------|------------------------------------|
+| Macrorecorder | Hulpmiddel dat uitgevoerde handelingen vastlegt als bewerkbare tekst. |
+| Macro | Opgeslagen reeks opdrachten die ImageJ/Fiji opnieuw kan uitvoeren. |
+| Commentaar (`//`) | Tekst na `//` op dezelfde regel die Fiji niet uitvoert. |
+| Batchbewerking | Dezelfde macro achtereenvolgens op meerdere beelden toepassen. |
+
+::: course-navigation
+[Vorige: Opdrachten Deel 2](opdrachten-deel-2.qmd){.btn .btn-outline-secondary}
+
+[Volgende: Kennistest Deel 3](kennistest-deel-3.qmd){.btn .btn-primary .course-next}
+:::

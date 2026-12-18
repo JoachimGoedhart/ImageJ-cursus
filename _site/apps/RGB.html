@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RGB-kleuren mengen</title>
+  <style>
+    body { font-family: system-ui, sans-serif; color: #222; margin: 0 auto; max-width: 54rem; padding: 1.25rem; }
+    a { color: #125785; }
+    .mixer { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: start; }
+    .controls { flex: 1 1 17rem; background: #f5f5f5; border-radius: .5rem; padding: 1rem; }
+    .channel + .channel { margin-top: 1rem; }
+    label { display: block; font-weight: 600; }
+    .slider-row { display: flex; align-items: center; gap: .6rem; }
+    input { flex: 1; min-width: 0; accent-color: var(--accent); }
+    .value { min-width: 3ch; text-align: right; font-variant-numeric: tabular-nums; }
+    .swatch, .preview { border: 1px solid #737373; border-radius: .25rem; box-sizing: border-box; }
+    .swatch { width: 2rem; height: 2rem; }
+    figure { flex: 1 1 15rem; max-width: 22rem; margin: 0; text-align: center; }
+    .preview { width: 100%; aspect-ratio: 1; background: rgb(255, 0, 0); }
+    figcaption { margin-top: .5rem; font-size: 1.125rem; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <p><a href="../deel-2.html#college-6">Terug naar videocollege 6</a></p>
+  <h1>RGB-kleuren mengen</h1>
+  <p>Stel rood, groen en blauw in van 0 tot 255. Naast elke schuifregelaar zie je de kleur van dat kanaal afzonderlijk. Het grote vierkant toont de mengkleur.</p>
+
+  <div class="mixer">
+    <div class="controls">
+      <div class="channel" style="--accent: #b52121">
+        <label for="red">Rood (R)</label>
+        <div class="slider-row">
+          <input id="red" type="range" min="0" max="255" step="1" value="255">
+          <span id="red-value" class="value" aria-hidden="true">255</span>
+          <span id="red-swatch" class="swatch" aria-hidden="true" style="background: rgb(255, 0, 0)"></span>
+        </div>
+      </div>
+      <div class="channel" style="--accent: #227537">
+        <label for="green">Groen (G)</label>
+        <div class="slider-row">
+          <input id="green" type="range" min="0" max="255" step="1" value="0">
+          <span id="green-value" class="value" aria-hidden="true">0</span>
+          <span id="green-swatch" class="swatch" aria-hidden="true" style="background: rgb(0, 0, 0)"></span>
+        </div>
+      </div>
+      <div class="channel" style="--accent: #235bb4">
+        <label for="blue">Blauw (B)</label>
+        <div class="slider-row">
+          <input id="blue" type="range" min="0" max="255" step="1" value="0">
+          <span id="blue-value" class="value" aria-hidden="true">0</span>
+          <span id="blue-swatch" class="swatch" aria-hidden="true" style="background: rgb(0, 0, 0)"></span>
+        </div>
+      </div>
+    </div>
+
+    <figure>
+      <div id="preview" class="preview" aria-hidden="true"></div>
+      <figcaption>RGB <code id="rgb-code">(255, 0, 0)</code></figcaption>
+    </figure>
+  </div>
+
+  <script>
+    const channels = ['red', 'green', 'blue'].map((name) => ({
+      slider: document.getElementById(name),
+      value: document.getElementById(`${name}-value`),
+      swatch: document.getElementById(`${name}-swatch`)
+    }));
+    const preview = document.getElementById('preview');
+    const code = document.getElementById('rgb-code');
+
+    function update() {
+      const values = channels.map(({ slider }) => slider.valueAsNumber);
+      channels.forEach(({ value, swatch }, index) => {
+        value.textContent = values[index];
+        const single = values.map((intensity, channel) => channel === index ? intensity : 0);
+        swatch.style.backgroundColor = `rgb(${single.join(', ')})`;
+      });
+      const tuple = `(${values.join(', ')})`;
+      preview.style.backgroundColor = `rgb${tuple}`;
+      code.textContent = tuple;
+    }
+
+    channels.forEach(({ slider }) => slider.addEventListener('input', update));
+    update();
+  </script>
+</body>
+</html>

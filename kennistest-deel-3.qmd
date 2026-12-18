@@ -1,0 +1,11 @@
+---
+title: "Kennistest Deel 3"
+---
+
+{{< include _kennistest-3.qmd >}}
+
+::: {.course-navigation}
+[Vorige: Videocolleges Deel 3](deel-3.qmd){.btn .btn-outline-secondary}
+
+[Volgende: Opdrachten Deel 3](opdrachten-deel-3.qmd){.btn .btn-primary .course-next}
+:::

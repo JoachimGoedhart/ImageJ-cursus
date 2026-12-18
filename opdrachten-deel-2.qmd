@@ -9,5 +9,5 @@ toc-depth: 2
 ::: {.course-navigation}
 [Vorige: Kennistest Deel 2](kennistest-deel-2.qmd){.btn .btn-outline-secondary}
 
-[Terug naar het cursusoverzicht](index.qmd){.btn .btn-primary .course-next}
+[Volgende: Videocolleges Deel 3](deel-3.qmd){.btn .btn-primary .course-next}
 :::

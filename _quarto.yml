@@ -9,9 +9,15 @@ project:
     - deel-2.qmd
     - kennistest-deel-2.qmd
     - opdrachten-deel-2.qmd
+    - deel-3.qmd
+    - kennistest-deel-3.qmd
+    - opdrachten-deel-3.qmd
   resources:
     - quiz.js
     - downloads/*.zip
+    - apps/ImageSize.html
+    - apps/RGB.html
+    - images/Checklist-minimal.png
 
 website:
   title: "ImageJ-cursus"
@@ -19,10 +25,14 @@ website:
   navbar:
     title: false
     left:
+      - href: index.qmd
+        text: Home
       - href: deel-1.qmd
         text: Deel 1
       - href: deel-2.qmd
         text: Deel 2
+      - href: deel-3.qmd
+        text: Deel 3
 
 lang: nl
 

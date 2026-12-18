@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greyscale Image SizeR</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 20px; color: #222; }
+  h1 { font-size: 1.6rem; margin-top: 0; }
+  .layout { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+  .sidebar { width: 260px; background: #f5f5f5; border-radius: 6px; padding: 16px; }
+  label { display: block; font-weight: 600; margin: 0 0 4px; }
+  select { width: 100%; padding: 6px; margin-bottom: 16px; }
+  .info { background: #fff; border: 1px solid #ddd; border-radius: 4px; padding: 10px 12px; }
+  .info h4 { margin: 0 0 8px; }
+  .info p { margin: 4px 0; }
+  .main { text-align: center; }
+  #title { font-weight: 700; margin-bottom: 8px; }
+  canvas { width: min(512px, 90vw); height: min(512px, 90vw);
+           image-rendering: pixelated; image-rendering: crisp-edges;
+           border: 1px solid #ccc; }
+</style>
+</head>
+<body>
+<h1>Greyscale Image SizeR</h1>
+<p lang="nl"><a href="../deel-1.html#college-3">Terug naar videocollege 3</a> · <a href="../opdrachten-deel-1.html#beeld--en-bestandsgrootte">Naar opdracht 4</a></p>
+<div class="layout">
+  <div class="sidebar">
+    <label for="resolution">Image Size (Pixels x Pixels):</label>
+    <select id="resolution">
+      <option value="32">32x32</option>
+      <option value="64">64x64</option>
+      <option value="128">128x128</option>
+      <option value="256" selected>256x256</option>
+      <option value="512">512x512</option>
+      <option value="1024">1024x1024</option>
+    </select>
+
+    <label for="bitDepth">Pixel Bit depth:</label>
+    <select id="bitDepth">
+      <option>1</option><option>2</option><option>3</option><option>4</option>
+      <option selected>8</option><option>16</option>
+    </select>
+
+    <div class="info">
+      <h4>Memory/File Size</h4>
+      <p><strong>Size in pixels: </strong><span id="i-size"></span></p>
+      <p><strong>Total Pixels: </strong><span id="i-total"></span></p>
+      <p><strong>Greyscale Levels: </strong><span id="i-levels"></span></p>
+      <p><strong>Size: </strong><span id="i-bytes"></span></p>
+    </div>
+  </div>
+
+  <div class="main">
+    <div id="title"></div>
+    <canvas id="canvas"></canvas>
+  </div>
+</div>
+
+<script>
+const resSel = document.getElementById("resolution");
+const bitSel = document.getElementById("bitDepth");
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+
+let cachedRes = null;
+let baseMat = null; // Float64Array, normalized 0-1, index = i*res + j
+
+// Base pattern: depends only on resolution (cached)
+function getBase(res) {
+  if (cachedRes === res) return baseMat;
+  const m = new Float64Array(res * res);
+  let min = Infinity, max = -Infinity;
+  for (let i = 1; i <= res; i++) {
+    for (let j = 1; j <= res; j++) {
+      const v = 2 * Math.sin(i / res * 15) + 2 * Math.cos(j / res * 15);
+      m[(i - 1) * res + (j - 1)] = v;
+      if (v < min) min = v;
+      if (v > max) max = v;
+    }
+  }
+  for (let k = 0; k < m.length; k++) m[k] = (m[k] - min) / (max - min);
+  cachedRes = res;
+  baseMat = m;
+  return m;
+}
+
+function formatBytes(bytes) {
+  const units = ["Bytes", "KB", "MB"];
+  let u = 0;
+  while (bytes >= 1024 && u < units.length - 1) { bytes /= 1024; u++; }
+  return (Math.round(bytes * 100) / 100) + " " + units[u];
+}
+
+function update() {
+  const res = parseInt(resSel.value, 10);
+  const bits = parseInt(bitSel.value, 10);
+  const levels = 2 ** bits;
+  const base = getBase(res);
+
+  canvas.width = res;
+  canvas.height = res;
+  const img = ctx.createImageData(res, res);
+
+  // As in R's image(): i = x axis, j = y axis (bottom to top)
+  for (let i = 0; i < res; i++) {
+    for (let j = 0; j < res; j++) {
+      const q = Math.round(base[i * res + j] * (levels - 1)); // quantize
+      const g = Math.round(q / (levels - 1) * 255);
+      const p = ((res - 1 - j) * res + i) * 4;
+      img.data[p] = img.data[p + 1] = img.data[p + 2] = g;
+      img.data[p + 3] = 255;
+    }
+  }
+  ctx.putImageData(img, 0, 0);
+
+  const pixels = res * res;
+  const bytes = pixels * bits / 8;
+  document.getElementById("title").textContent =
+    `${res}x${res} | ${bits} bit (${levels} levels)`;
+  document.getElementById("i-size").textContent = `${res} x ${res}`;
+  document.getElementById("i-total").textContent = pixels.toLocaleString("en-US");
+  document.getElementById("i-levels").textContent = levels.toLocaleString("en-US");
+  document.getElementById("i-bytes").textContent = formatBytes(bytes);
+}
+
+resSel.addEventListener("change", update);
+bitSel.addEventListener("change", update);
+update();
+</script>
+</body>
+</html>

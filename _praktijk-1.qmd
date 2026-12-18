@@ -1,15 +1,18 @@
 ## Praktijkopdrachten deel 1 {#praktijk-deel-1}
 
 Maak deze opdrachten na videocolleges 1–5 en de theoriequiz. [Download de oefenbestanden voor deel 1 (ZIP)](downloads/imagej-oefenbestanden-deel-1.zip), pak het ZIP-bestand uit en open de beelden in Fiji. Bewaar bewerkte beelden onder een nieuwe naam.
+De antwoorden vind je onderaan de pagina.
 
 ::: {.callout-tip collapse="true" title="Aan de slag met Fiji"}
-**Openen en sluiten.** Open `Nucleus.tif` via `File > Open`. In dit grijswaardenbeeld zijn de celkernen gemarkeerd. De bestandsnaam staat in de titelbalk; met `Image > Rename` kun je het venster hernoemen. Sluit het beeld via `File > Close` en open het opnieuw door het bestand op de Fiji-werkbalk te slepen. Gebruik op een Mac de Command-toets waar een sneltoets in de Windows-versie Ctrl gebruikt.
+**Openen en sluiten.** Open `Nucleus.tif` via `File > Open`. In dit grijswaardenbeeld zijn de celkernen gemarkeerd. De bestandsnaam staat in de titelbalk van het scherm met het plaatje; met `Image > Rename` kun je het scherm/venster hernoemen. Sluit het beeld via `File > Close` en open het opnieuw door het bestand op de Fiji-knoppenbalk te slepen. Gebruik op een Mac de Command-toets waar een sneltoets in de Windows-versie Ctrl gebruikt.
 
-**Zoomen en verschuiven.** Open `HeLa-Actin.tif`. Zoom in en uit met het vergrootglas of met `+` en `−`. Dubbelklik op het vergrootglas om naar 100% terug te gaan. Als het ingezoomde beeld niet in het venster past, verschuif je de uitsnede met het handje of door met de spatiebalk ingedrukt te slepen.
+**Zoomen en verschuiven.** Open `Nucleus.tif`. Zoom in en uit met het vergrootglas of met `+` en `−`. Dubbelklik op het vergrootglas (in de knoppenbalk) om naar 100% terug te gaan. Als het ingezoomde beeld niet in het venster past, verschuif je de uitsnede met het handje of door met de spatiebalk ingedrukt te slepen.
 
-**Kopiëren en uitsnijden.** Open `Nucleus.tif` en maak met `Image > Duplicate` een kopie. Je vindt alle open beelden onder `Window`. Teken met het rechthoekgereedschap een selectie om een celkern. Verplaats de selectie door van binnenuit te slepen en pas de grootte aan via de hoekpunten. Gebruik opnieuw `Image > Duplicate` om alleen die uitsnede te kopiëren. Selecteer een andere kern in het oorspronkelijke beeld en probeer `Image > Crop`. Klik buiten de selectie om haar op te heffen.
+**Kopiëren en uitsnijden.** Open `Nucleus.tif` en maak met `Image > Duplicate` een kopie. Je vindt alle open beelden onder `Window`. Selecteer op de ImageJ knoppenbalk het rechthoekige icoontje (helemaal rechts) en vervolgens kun je in het beeld een rechthoekige selectie maken om een celkern. Verplaats de selectie door van binnenuit te slepen en pas de grootte aan via de hoekpunten. Gebruik opnieuw `Image > Duplicate` om alleen die uitsnede te kopiëren. Selecteer een andere kern in het oorspronkelijke beeld en probeer `Image > Crop`. Klik buiten de selectie om deze op te heffen.
 
-**Pixelwaarden bekijken.** Open `HeLa-Actin.tif`. Boven het beeld staat dat het 512 × 512 pixels groot is en een bitdiepte van 8 bit heeft. Beweeg de aanwijzer over het beeld om de positie en pixelwaarde in de statusbalk te zien. Zoom ver in om de losse pixels te onderscheiden. De waarden lopen van 0 tot en met 255. Open `Analyze > Histogram`, klik op `Live` en verschuif een rechthoekige selectie. Kijk hoe het histogram mee verandert.
+**Pixelwaarden bekijken.** Open `Nucleus.tif`. Boven het beeld staat dat het 696 × 520 pixels groot is en een bitdiepte van 8 bit heeft. Beweeg de aanwijzer over het beeld om de positie en pixelwaarde in de statusbalk te zien. Zoom ver in om de losse pixels te onderscheiden. De waarden lopen van 0 tot en met 255. Open `Analyze > Histogram`, klik op `Live` en verschuif een rechthoekige selectie. Kijk hoe het histogram mee verandert.
+
+**Meten.** Open `Nucleus.tif`. Selecteer op de knoppenbalk het icoontje met de lijn, dit is de 'linetool'. Hiermee kun je in het plaatje een lijn tekenen, bijvoorbeeld over een kern heen. Via `Analyze > Plot Profile` kun je het intensiteits profiel zichtbaar maken. Als je vervolgens op de grafiek de "live" knop selecteert, dan kun je de lijn in het venster verplaatsen en dan zie je dat de grafiek aangepast wordt. Via `Analyze > Measure` kun je de lengte en hoek van de lijn meten. Wat er precies aan meetgegevens wordt weergegeven kun je aanpassen in `Analyze > Set Measurements...`.
 :::
 
 ### 1. Intensiteitswaarden
@@ -31,9 +34,11 @@ Open `invisible-message.tif`. Pas `Brightness/Contrast` aan totdat de donkere de
 3.  Sla hetzelfde beeld van 100 × 100 pixels op als TIFF en vergelijk de grootte met die van het Raw-bestand. Wat staat er naast de pixelwaarden in het TIFF-bestand?
 4.  Herhaal de berekening en controle voor een 16-bits beeld van 100 × 100 pixels. Hoe groot is vervolgens een 16-bits timelapsestack met 200 beelden van 1000 × 1000 pixels? Je kunt dit controleren door bij een nieuw beeld het aantal slices op 200 te zetten.
 
+Controleer na je berekeningen het verband tussen afmetingen, bitdiepte en de hoeveelheid pixeldata met [Greyscale Image SizeR](apps/ImageSize.html). De app gebruikt vaste beeldafmetingen en telt geen TIFF-metadata mee.
+
 ### 5. Lijnlengte meten
 
-Open `Line-length.tif`. Schat welke van de twee lijnen langer is. Trek met het lijninstrument een meetlijn van begin tot eind over elk lijnstuk en kies `Analyze > Measure`. Komen de metingen overeen met je eerste indruk?
+Open `Line-length.tif`. Schat welke van de twee lijnen langer is. Trek met het lijninstrument een meetlijn van begin tot eind over elk lijnstuk en kies `Analyze > Measure`. Wat er precies aan meetgegevens wordt weergegeven in het "Results" scherm, kun je aanpassen in `Analyze > Set Measurements...`. Komen de lengtemetingen overeen met je eerste indruk? In welke eenheid wordt de lengte weergegeven?
 
 ### 6. Diameters meten
 
@@ -41,7 +46,7 @@ Open `Dot-sizes.tif`. Schat welke van de twee middelste stippen groter is. Meet 
 
 ### 7. Een schaalbalk toevoegen
 
-Open `HeLa-Actin.tif`. Controleer of het beeld in µm is gekalibreerd. Waaraan zie je dat? Voeg rechtsonder een schaalbalk toe die past bij de grootte van het beeld. Als je "overlay" uitzet, dan wordt de scalebar aan je plaatje toegevoegd. Dat is noodzakelijk als je het plaatje met schaalbalk wilt opslaan. Let op dat je door het toevoegen van de schaalbalk je plaatje (onherroepelijk) verandert. Doe dit dus nooit met ruwe data.
+Open `HeLa-Actin.tif`. Controleer of het beeld in µm is gekalibreerd. Waaraan zie je dat? Voeg rechtsonder een schaalbalk toe die past bij de grootte van het beeld. Als je "overlay" uitzet, dan wordt de scalebar aan je plaatje toegevoegd. Dat is noodzakelijk als je het plaatje met scalebar wilt opslaan. Let op dat je door het toevoegen van de scalebar je plaatje (onherroepelijk) verandert. Doe dit dus nooit met ruwe data.
 
 ### 8. TIFF en JPEG vergelijken
 
@@ -60,46 +65,44 @@ Open `Nucleus-16bit.tif`. Zet het histogram naast het beeld en klik op `Live`. P
 
 Open een antwoord nadat je de opdracht zelf hebt geprobeerd.
 
-::: {.callout-note collapse="true" title="1. Intensiteitswaarden"}
+::: {.callout-note collapse="true" title="Antwoord 1: Intensiteitswaarden"}
 De grijze vlakken kunnen verschillend lijken door de zwarte en witte strepen eromheen. Meet binnen de vlakken, uit de buurt van de randen: beide geven dezelfde grijswaarde (180). Het verschil zit in de waarneming, niet in de daadwerkelijke pixelwaarde.
 :::
 
-::: {.callout-note collapse="true" title="2. Weergave vergelijken"}
+::: {.callout-note collapse="true" title="Antwoord 2: Weergave vergelijken"}
 In het onbehandelde monster (`Hela-Nucleus-untreated.tif`) fluoresceren de kernen sterker. Echter, als je de beelden opent dan optimaliseert ImageJ/FIJI de weergave en daardoor zien beide beelden er vergelijkbaar (even helder) uit.
 
 In het "Brightness/Contrast" panel kun je de schaal aanpassen onder "Set". Als je dan kiest voor 100 als minimum en 1200 als maximum en aanvinkt "Propagate to all other open images" dan wordt deze weergave toegepast op alle beelden en kun je de intensiteiten vergelijken.
 :::
 
-::: {.callout-note collapse="true" title="3. Een verborgen boodschap zichtbaar maken"}
+::: {.callout-note collapse="true" title="Antwoord 3: Een verborgen boodschap zichtbaar maken"}
 Verlaag het maximum van het weergavebereik (met Brightness/Contrast) totdat de zwakke tekst zich aftekent tegen de achtergrond. De maximum grijswaarde is dan 10 of minder.
-
-![Voorbeeldafbeelding: een weergave van `invisible-message.tif` waarin de verborgen boodschap leesbaar is, met het ingestelde minimum en maximum in het bijschrift.](images/antwoorden/opdracht-03.png)
 :::
 
-::: {.callout-note collapse="true" title="4. Beeld- en bestandsgrootte"}
+::: {.callout-note collapse="true" title="Antwoord 4: Beeld- en bestandsgrootte"}
 Een 8-bits beeld van 100 × 100 pixels bevat 10.000 bytes aan pixeldata. Bij 16 bit is dat 20.000 bytes. Een stack van 200 × 1000 × 1000 pixels met 16 bit bevat 400.000.000 bytes aan pixeldata (400 MB, ongeveer 381 MiB).
 
 Een Raw-bestand bevat hier alleen de pixeldata. Fiji moet weten hoe de bytes worden gegroepeerd en over de rijen worden verdeeld. Ook 80 × 125 geeft 10.000 pixels, maar de rijlengte is anders. Een TIFF file bevat onder meer informatie over de afmetingen, bitdiepte en eventueel kalibratie. Die informatie verklaart het verschil in bestandsgrootte bij een onbewerkte, ongecomprimeerde export.
 :::
 
-::: {.callout-note collapse="true" title="5. Lijnlengte meten"}
-De centrale lijnstukken horen bij meting ongeveer even lang uit te komen. Meet alleen tussen de uiteinden van het rechte lijnstuk; neem de pijlvleugels en de omringende figuren niet mee. Een verschil van enkele pixels kan ontstaan doordat je net andere eindpunten kiest.
+::: {.callout-note collapse="true" title="Antwoord 5: Lijnlengte meten"}
+De centrale lijnstukken horen bij meting ongeveer even lang uit te komen. Meet alleen tussen de uiteinden van het rechte lijnstuk; neem de pijlvleugels en de omringende figuren niet mee. Een verschil van enkele pixels kan ontstaan doordat je net andere eindpunten kiest. Het resultaat van de meting laat een waarde van ongeveer 0,84 zien. Dit is in inches, omdat het beeld gekalibreerd is in inch.
 :::
 
-::: {.callout-note collapse="true" title="6. Diameters meten"}
-De twee middelste stippen lijken door hun omgeving verschillend van grootte. Gemeten door het midden zijn hun diameters ongeveer gelijk. Het bronbestand is gekalibreerd in inch, dat staat ook linksboven in het image. Een scaler bar van 0,7 inch is ongeveer zo lang als de diameter van de middelste stippen. Geef de scalebar weer in zwart als je deze rechtsonder zet (en niet in wit anders zie je deze niet in de achtergrond).
+::: {.callout-note collapse="true" title="Antwoord 6: Diameters meten"}
+De twee middelste stippen lijken door hun omgeving verschillend van grootte. Gemeten door het midden zijn hun diameters ongeveer gelijk. Het bronbestand is gekalibreerd in micrometer, dat staat ook linksboven in het image. De diameter van de middelste stippen is ongeveer 68 µm. Je kan een scalebar een lengte van 68 µm geven om deze direct te kunnen vergelijken met de diameter. Een andere lengte (bv. 50 µm of 30 µm) is ook goed, maar controleer of het consistent is met je meting. Zet de schaalbar rechtsonder dan overlapt het niet met de structuren en geef deze weer in zwart (en niet in wit anders zie je deze niet in de achtergrond).
 :::
 
-::: {.callout-note collapse="true" title="7. Een schaalbalk toevoegen"}
+::: {.callout-note collapse="true" title="Antwoord 7: Een schaalbalk toevoegen"}
 Boven het beeld zie je de afmetingen in µm. Het beeld is ongeveer 109 µm breed, dus een balk van 20 µm is een bruikbare keuze.
 
-![Voorbeeldafbeelding: `HeLa-Actin.tif` met rechtsonder een duidelijk leesbare schaalbalk van 20 µm.](images/antwoorden/opdracht-07.png)
+![Voorbeeldafbeelding: `HeLa-Actin.tif` met rechtsonder een duidelijk leesbare schaalbalk van 20 µm.](images/antwoorden/opdracht-07_HeLa-Actin-scalebar.png)
 :::
 
-::: {.callout-note collapse="true" title="8. TIFF en JPEG vergelijken"}
-In de meegeleverde bestanden is de TIFF ongeveer 263 kB en de JPEG ongeveer 14,5 kB. De beelden lijken op normale grootte sterk op elkaar. Ingezoomd kun je bij JPEG onder meer blokjes, kleine veranderingen langs randen of verlies van fijne details zien. Bij opdracht 15 maak je de verschillen meetbaar.
+::: {.callout-note collapse="true" title="Antwoord 8: TIFF en JPEG vergelijken"}
+In de meegeleverde bestanden is de TIFF ongeveer 263 kB en de JPEG ongeveer 14,5 kB. De beelden lijken op normale grootte sterk op elkaar. Ingezoomd kun je bij JPEG onder meer blokjes, kleine veranderingen langs randen of verlies van fijne details zien. Bij opdracht 16 maak je de verschillen meetbaar.
 :::
 
-::: {.callout-note collapse="true" title="9. Histogram"}
+::: {.callout-note collapse="true" title="Antwoord 9: Histogram"}
 `Edit > Invert` en de omzetting naar 8 bit veranderen de pixelwaarden. Bij 8 bit worden de waarden naar maximaal 256 niveaus teruggebracht; het ingestelde weergavebereik kan daarbij bepalen welke waarden samenvallen. Een andere LUT en een aanpassing van `Brightness/Contrast` zonder `Apply` veranderen alleen de weergave. De verdeling van de oorspronkelijke pixelwaarden blijft dan gelijk.
 :::

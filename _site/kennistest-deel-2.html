@@ -86,12 +86,20 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./deel-1.html"> 
 <span class="menu-text">Deel 1</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./deel-2.html"> 
 <span class="menu-text">Deel 2</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./deel-3.html"> 
+<span class="menu-text">Deel 3</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -129,7 +137,7 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="quiz-deel-2" class="level2">
 <h2 class="anchored" data-anchor-id="quiz-deel-2">Test je kennis</h2>
-<p>De onderstaande vragen zijn bedoeld om je kennis te testen, en worden niet beoordeeld. Kies het juiste antwoord. Je krijgt feedback per vraag en kunt zo vaak kiezen als je wilt.</p>
+<p>Kies per vraag één antwoord. Je krijgt meteen feedback en kunt zo vaak opnieuw kiezen als je wilt.</p>
 <noscript><p>Schakel JavaScript in om de quiz te maken.</p></noscript>
 <div class="course-quiz" hidden="">
 <fieldset class="quiz-question" data-answer="C">
@@ -180,53 +188,21 @@ ul.task-list li input[type="checkbox"] {
   <label><input type="radio" name="vraag-14" value="D"> <span>D. Verbreed het weergavebereik zodat de banden een groter verschil in schermtint vertonen.</span></label>
   <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Voor deze manier van kwantificeren moet de gemeten bandwaarde boven de achtergrondwaarde liggen; een verandering van schermtinten doet dat niet. <a href="https://youtu.be/65g9yiJXU_U?t=625">Videocollege 7, 10:25–11:07</a>.</span></p>
 </fieldset>
-<fieldset class="quiz-question" data-answer="B">
-  <legend><strong>Vraag 15.</strong> Een student deelt elke pixelwaarde van een 8-bits beeld door 3. Eén pixel heeft waarde 10. Hoe kan de student voorkomen dat het resultaat voor die pixel wordt afgerond naar een geheel getal?</legend>
-  <label><input type="radio" name="vraag-15" value="A"> <span>A. Sla de uitkomst op in een 16-bits beeld dat alleen gehele getallen bevat.</span></label>
-  <label><input type="radio" name="vraag-15" value="B"> <span>B. Zet het beeld vóór de bewerking om naar een 32-bits beeld met kommagetallen.</span></label>
-  <label><input type="radio" name="vraag-15" value="C"> <span>C. Verander het weergavebereik zodat de waarde tussen twee grijstinten valt.</span></label>
-  <label><input type="radio" name="vraag-15" value="D"> <span>D. Sla de 8-bits uitkomst op en zet die daarna om naar 32 bit.</span></label>
-  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Een 32-bits floatbeeld kan een uitkomst met cijfers achter de komma opslaan; achteraf omzetten herstelt de afgeronde cijfers niet. <a href="https://youtu.be/NUh0E7gYFaI?t=146">Videocollege 8, 02:26–03:22</a>.</span></p>
-</fieldset>
-<fieldset class="quiz-question" data-answer="A">
-  <legend><strong>Vraag 16.</strong> Waarom wordt een abrupte overgang tussen een donker en een licht gebied geleidelijker na toepassing van het 3 × 3-smoothfilter uit het college?</legend>
-  <label><input type="radio" name="vraag-16" value="A"> <span>A. Pixels bij de grens worden vervangen door een gemiddelde waarin waarden van beide kanten meetellen.</span></label>
-  <label><input type="radio" name="vraag-16" value="B"> <span>B. Pixels bij de grens worden vervangen door de meest voorkomende waarde in hun eigen gebied.</span></label>
-  <label><input type="radio" name="vraag-16" value="C"> <span>C. De laagste en hoogste waarden in het volledige beeld worden naar elkaar toe geschoven.</span></label>
-  <label><input type="radio" name="vraag-16" value="D"> <span>D. De pixels aan weerszijden van de grens wisselen van plek zonder dat hun waarden veranderen.</span></label>
-  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Dicht bij de grens daalt de waarde aan de lichte kant door donkere buren en stijgt die aan de donkere kant door lichte buren. <a href="https://youtu.be/xX1huuVnHQk?t=267">Videocollege 9, 04:27–05:20</a>.</span></p>
+<fieldset class="quiz-question" data-answer="D">
+  <legend><strong>Vraag 15.</strong> Een overzichtsopname toont vier op elkaar lijkende celkernen. Een inzet toont één daarvan op grotere schaal. Hoe maak je voor de lezer duidelijk welke kern in de inzet staat?</legend>
+  <label><input type="radio" name="vraag-15" value="A"> <span>A. Zet beide panelen op één lijn en plaats bij elk paneel een schaalbalk.</span></label>
+  <label><input type="radio" name="vraag-15" value="B"> <span>B. Gebruik voor beide panelen dezelfde grijswaarden en dezelfde paneelhoogte.</span></label>
+  <label><input type="radio" name="vraag-15" value="C"> <span>C. Zet bij beide panelen de naam van de kleuring en de gebruikte vergroting.</span></label>
+  <label><input type="radio" name="vraag-15" value="D"> <span>D. Zet in het grote beeld een kader om het gebied dat je apart weergeeft.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Een kader in het overzicht wijst de exacte herkomst van de uitvergroting aan. <a href="https://youtu.be/B6QZck0vG0k?t=227">Videocollege 8, 03:47–04:14</a>.</span></p>
 </fieldset>
 <fieldset class="quiz-question" data-answer="C">
-  <legend><strong>Vraag 17.</strong> Een student wil een beeld gladder maken, maar wil dat de oorspronkelijke waarde van de middelste pixel zwaarder meetelt dan die van de buitenste pixels. Welke aanpassing past daarbij?</legend>
-  <label><input type="radio" name="vraag-17" value="A"> <span>A. Vergroot het venster van 3 × 3 naar 5 × 5 en houd alle gewichten gelijk.</span></label>
-  <label><input type="radio" name="vraag-17" value="B"> <span>B. Geef iedere buitenste positie een groter gewicht dan de middelste positie.</span></label>
-  <label><input type="radio" name="vraag-17" value="C"> <span>C. Gebruik een Gaussiaans filter waarin de gewichten vanaf het midden afnemen.</span></label>
-  <label><input type="radio" name="vraag-17" value="D"> <span>D. Sorteer de waarden en kies de middelste waarde uit de gesorteerde lijst.</span></label>
-  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Een Gaussiaans filter laat posities dicht bij het midden zwaarder meewegen dan posities verder weg. <a href="https://youtu.be/xX1huuVnHQk?t=354">Videocollege 9, 05:54–06:34</a>.</span></p>
-</fieldset>
-<fieldset class="quiz-question" data-answer="D">
-  <legend><strong>Vraag 18.</strong> Een pixel in een vlak gebied heeft door ruis waarde 255. Vier van zijn acht buren hebben waarde 20 en de andere vier waarde 21. Welke waarde krijgt deze pixel met een 3 × 3-mediaanfilter?</legend>
-  <label><input type="radio" name="vraag-18" value="A"> <span>A. 20</span></label>
-  <label><input type="radio" name="vraag-18" value="B"> <span>B. 47</span></label>
-  <label><input type="radio" name="vraag-18" value="C"> <span>C. 255</span></label>
-  <label><input type="radio" name="vraag-18" value="D"> <span>D. 21</span></label>
-  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Na het sorteren staan eerst de vier waarden van 20, zodat 21 op de vijfde en middelste plaats staat. <a href="https://youtu.be/xX1huuVnHQk?t=498">Videocollege 9, 08:18–08:41</a>.</span></p>
-</fieldset>
-<fieldset class="quiz-question" data-answer="C">
-  <legend><strong>Vraag 19.</strong> Wat blijft er van de grijswaarden over nadat je een drempel hebt toegepast en ImageJ een binair masker heeft gemaakt?</legend>
-  <label><input type="radio" name="vraag-19" value="A"> <span>A. Iedere pixel houdt zijn intensiteit en krijgt alleen een andere schermkleur.</span></label>
-  <label><input type="radio" name="vraag-19" value="B"> <span>B. Voorgrondpixels houden hun intensiteit en achtergrondpixels krijgen één vaste waarde.</span></label>
-  <label><input type="radio" name="vraag-19" value="C"> <span>C. Iedere pixel krijgt één van twee waarden, afhankelijk van de klasse waarin hij valt.</span></label>
-  <label><input type="radio" name="vraag-19" value="D"> <span>D. Iedere groep aangrenzende voorgrondpixels krijgt een eigen intensiteitswaarde.</span></label>
-  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Het masker bewaart per pixel alleen of die voorgrond of achtergrond is, niet hoe sterk het oorspronkelijke signaal was. <a href="https://youtu.be/KRrMwdwlKGg?t=232">Videocollege 10, 03:52–04:35</a>.</span></p>
-</fieldset>
-<fieldset class="quiz-question" data-answer="D">
-  <legend><strong>Vraag 20.</strong> Wat levert de optie Add to Manager bij Analyze Particles op dat je kunt gebruiken bij een vervolgmeting op het oorspronkelijke beeld?</legend>
-  <label><input type="radio" name="vraag-20" value="A"> <span>A. Eén rechthoekige selectie rond alle gedetecteerde objecten samen.</span></label>
-  <label><input type="radio" name="vraag-20" value="B"> <span>B. Eén histogram per object zonder informatie over de positie in het beeld.</span></label>
-  <label><input type="radio" name="vraag-20" value="C"> <span>C. Eén lijst met gemiddelde intensiteiten die het programma als selecties weergeeft.</span></label>
-  <label><input type="radio" name="vraag-20" value="D"> <span>D. Een aparte selectie met de omtrek en positie van ieder gedetecteerd object.</span></label>
-  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Analyze Particles bewaart voor elk herkend object een eigen ROI die je op het bronbeeld kunt terugvinden. <a href="https://youtu.be/KRrMwdwlKGg?t=508">Videocollege 10, 08:28–09:00 en 09:30–09:45</a>.</span></p>
+  <legend><strong>Vraag 16.</strong> Waarom stel je Brightness &amp; Contrast voor twee opnamen niet onafhankelijk af als je wilt vergelijken hoe sterk de fluorescentie is?</legend>
+  <label><input type="radio" name="vraag-16" value="A"> <span>A. Een donkere achtergrond maakt heldere structuren in beide panelen even licht.</span></label>
+  <label><input type="radio" name="vraag-16" value="B"> <span>B. De zwakste opname krijgt daardoor minder beschikbare grijstinten dan de sterkste.</span></label>
+  <label><input type="radio" name="vraag-16" value="C"> <span>C. Dezelfde pixelwaarde kan in de twee panelen als een andere grijstint verschijnen.</span></label>
+  <label><input type="radio" name="vraag-16" value="D"> <span>D. De opname met het grootste beeldveld krijgt daardoor een helderdere achtergrond.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden="">Met dezelfde contrastinstellingen blijft de relatie tussen pixelwaarde en weergegeven grijstint gelijk voor beide beelden. <a href="https://youtu.be/B6QZck0vG0k?t=370">Videocollege 8, 06:10–06:26</a>.</span></p>
 </fieldset>
 </div>
 <script src="quiz.js" defer=""></script>

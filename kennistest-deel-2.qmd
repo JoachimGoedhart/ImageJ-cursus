@@ -1,9 +1,8 @@
 ---
 title: "Kennistest Deel 2"
-toon-kennistest: true
 ---
 
-{{< include _deel-2-inhoud.qmd >}}
+{{< include _kennistest-2.qmd >}}
 
 ::: {.course-navigation}
 [Vorige: Videocolleges Deel 2](deel-2.qmd){.btn .btn-outline-secondary}

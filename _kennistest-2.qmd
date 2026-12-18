@@ -1,0 +1,74 @@
+## Test je kennis {#quiz-deel-2}
+
+Kies per vraag één antwoord. Je krijgt meteen feedback en kunt zo vaak opnieuw kiezen als je wilt.
+
+```{=html}
+<noscript><p>Schakel JavaScript in om de quiz te maken.</p></noscript>
+<div class="course-quiz" hidden>
+<fieldset class="quiz-question" data-answer="C">
+  <legend><strong>Vraag 9.</strong> Waarom heet kleurmenging op een beeldscherm additief?</legend>
+  <label><input type="radio" name="vraag-9" value="A"> <span>A. Pigmenten absorberen een deel van het licht dat uit het scherm komt.</span></label>
+  <label><input type="radio" name="vraag-9" value="B"> <span>B. De kanalen verdelen een vaste hoeveelheid wit licht over drie kleuren.</span></label>
+  <label><input type="radio" name="vraag-9" value="C"> <span>C. De schermelementen voegen gekleurd licht toe aan een donkere uitgangssituatie.</span></label>
+  <label><input type="radio" name="vraag-9" value="D"> <span>D. De gekleurde lagen houden elk een deel van het invallende licht tegen.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden>Een uitgeschakeld scherm is donker en de RGB-elementen dragen licht bij wanneer ze worden aangezet. <a href="https://youtu.be/hpAX0Ov5E1U?t=226">Videocollege 6, 03:46–04:28</a>.</span></p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="D">
+  <legend><strong>Vraag 10.</strong> Een schermpixel zendt rood en groen licht uit, beide op volle sterkte. Het blauwe element staat uit. Welke kleur geeft de pixel weer?</legend>
+  <label><input type="radio" name="vraag-10" value="A"> <span>A. Magenta</span></label>
+  <label><input type="radio" name="vraag-10" value="B"> <span>B. Wit</span></label>
+  <label><input type="radio" name="vraag-10" value="C"> <span>C. Cyaan</span></label>
+  <label><input type="radio" name="vraag-10" value="D"> <span>D. Geel</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden>In additieve RGB-menging vormen rood en groen samen geel als het blauwe kanaal uitstaat. <a href="https://youtu.be/hpAX0Ov5E1U?t=156">Videocollege 6, 02:36–03:09</a>.</span></p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="A">
+  <legend><strong>Vraag 11.</strong> Waarom kan het zinvol zijn om DNA, cytoskelet en organellen in één fluorescentiebeeld elk een eigen kleur te geven?</legend>
+  <label><input type="radio" name="vraag-11" value="A"> <span>A. Je kunt de signalen van de drie structuren in dezelfde weergave onderscheiden.</span></label>
+  <label><input type="radio" name="vraag-11" value="B"> <span>B. Je kunt het signaal van iedere structuur met een hogere bitdiepte opslaan.</span></label>
+  <label><input type="radio" name="vraag-11" value="C"> <span>C. Je kunt de intensiteiten van alle structuren direct op dezelfde schaal vergelijken.</span></label>
+  <label><input type="radio" name="vraag-11" value="D"> <span>D. Je kunt achteraf aan de schermkleuren zien met welke golflengtes de opnamen zijn gemaakt.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden>Elke kleur staat voor een ander bronbeeld, zodat de ruimtelijke verdeling van de structuren naast elkaar te zien is. <a href="https://youtu.be/hpAX0Ov5E1U?t=589">Videocollege 6, 09:49–10:17</a>.</span></p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="B">
+  <legend><strong>Vraag 12.</strong> Een student wil de fijne filamenten in één actineopname zo duidelijk mogelijk laten zien. Er zijn geen andere structuren om van elkaar te onderscheiden. Welke weergave heeft het beste contrast?</legend>
+  <label><input type="radio" name="vraag-12" value="A"> <span>A. Gebruik rood, omdat de kleuring met rode fluorescentie werd opgenomen.</span></label>
+  <label><input type="radio" name="vraag-12" value="B"> <span>B. Gebruik grijstinten, zodat de verschillen in helderheid duidelijk te zien zijn.</span></label>
+  <label><input type="radio" name="vraag-12" value="C"> <span>C. Gebruik blauw, zodat de positie van de filamenten aan hun kleur te herkennen is.</span></label>
+  <label><input type="radio" name="vraag-12" value="D"> <span>D. Verdeel het signaal over twee verschillende kleuren en toon die als overlay.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden>Voor de verdeling van één structuur draagt de intensiteit de informatie en geeft zwart-wit in het voorbeeld het duidelijkste contrast. <a href="https://youtu.be/hpAX0Ov5E1U?t=524">Videocollege 6, 08:44–09:26</a>.</span></p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="B">
+  <legend><strong>Vraag 13.</strong> Een student kiest in ImageJ een andere LUT voor een grijswaardenbeeld. Hoe kan het beeld direct van kleur veranderen terwijl een intensiteitsmeting hetzelfde resultaat geeft?</legend>
+  <label><input type="radio" name="vraag-13" value="A"> <span>A. Het programma verandert de pixelwaarden en corrigeert de meting met de nieuwe tabel.</span></label>
+  <label><input type="radio" name="vraag-13" value="B"> <span>B. Het programma wijzigt welke schermkleur bij iedere opgeslagen waarde hoort.</span></label>
+  <label><input type="radio" name="vraag-13" value="C"> <span>C. Het programma meet de helderheid van de schermkleuren en bewaart alleen hun volgorde.</span></label>
+  <label><input type="radio" name="vraag-13" value="D"> <span>D. Het programma herverdeelt de waarden over drie kanalen en meet daarvan het gemiddelde.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden>Een LUT koppelt opgeslagen pixelwaarden aan schermkleuren zonder de meetgegevens te veranderen. <a href="https://youtu.be/65g9yiJXU_U?t=88">Videocollege 7, 01:28–02:10</a>.</span></p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="A">
+  <legend><strong>Vraag 14.</strong> In een westernblot hebben de donkere banden lagere pixelwaarden dan de lichte achtergrond. Een student wil per band het signaal boven de achtergrond bepalen. Welke voorbereiding is nodig?</legend>
+  <label><input type="radio" name="vraag-14" value="A"> <span>A. Inverteer de pixelwaarden zodat de banden hogere waarden krijgen dan hun omgeving.</span></label>
+  <label><input type="radio" name="vraag-14" value="B"> <span>B. Inverteer alleen de LUT zodat de banden lichter ogen dan hun omgeving.</span></label>
+  <label><input type="radio" name="vraag-14" value="C"> <span>C. Trek van alle pixels dezelfde constante af zodat de waarden van de banden hoger worden dan die van de achtergrond.</span></label>
+  <label><input type="radio" name="vraag-14" value="D"> <span>D. Verbreed het weergavebereik zodat de banden een groter verschil in schermtint vertonen.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden>Voor deze manier van kwantificeren moet de gemeten bandwaarde boven de achtergrondwaarde liggen; een verandering van schermtinten doet dat niet. <a href="https://youtu.be/65g9yiJXU_U?t=625">Videocollege 7, 10:25–11:07</a>.</span></p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="D">
+  <legend><strong>Vraag 15.</strong> Een overzichtsopname toont vier op elkaar lijkende celkernen. Een inzet toont één daarvan op grotere schaal. Hoe maak je voor de lezer duidelijk welke kern in de inzet staat?</legend>
+  <label><input type="radio" name="vraag-15" value="A"> <span>A. Zet beide panelen op één lijn en plaats bij elk paneel een schaalbalk.</span></label>
+  <label><input type="radio" name="vraag-15" value="B"> <span>B. Gebruik voor beide panelen dezelfde grijswaarden en dezelfde paneelhoogte.</span></label>
+  <label><input type="radio" name="vraag-15" value="C"> <span>C. Zet bij beide panelen de naam van de kleuring en de gebruikte vergroting.</span></label>
+  <label><input type="radio" name="vraag-15" value="D"> <span>D. Zet in het grote beeld een kader om het gebied dat je apart weergeeft.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden>Een kader in het overzicht wijst de exacte herkomst van de uitvergroting aan. <a href="https://youtu.be/B6QZck0vG0k?t=227">Videocollege 8, 03:47–04:14</a>.</span></p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="C">
+  <legend><strong>Vraag 16.</strong> Waarom stel je Brightness &amp; Contrast voor twee opnamen niet onafhankelijk af als je wilt vergelijken hoe sterk de fluorescentie is?</legend>
+  <label><input type="radio" name="vraag-16" value="A"> <span>A. Een donkere achtergrond maakt heldere structuren in beide panelen even licht.</span></label>
+  <label><input type="radio" name="vraag-16" value="B"> <span>B. De zwakste opname krijgt daardoor minder beschikbare grijstinten dan de sterkste.</span></label>
+  <label><input type="radio" name="vraag-16" value="C"> <span>C. Dezelfde pixelwaarde kan in de twee panelen als een andere grijstint verschijnen.</span></label>
+  <label><input type="radio" name="vraag-16" value="D"> <span>D. De opname met het grootste beeldveld krijgt daardoor een helderdere achtergrond.</span></label>
+  <p class="quiz-feedback" role="status"><strong class="quiz-verdict"></strong> <span class="quiz-explanation" hidden>Met dezelfde contrastinstellingen blijft de relatie tussen pixelwaarde en weergegeven grijstint gelijk voor beide beelden. <a href="https://youtu.be/B6QZck0vG0k?t=370">Videocollege 8, 06:10–06:26</a>.</span></p>
+</fieldset>
+</div>
+<script src="quiz.js" defer></script>
+```

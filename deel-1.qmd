@@ -2,10 +2,150 @@
 title: "Videocolleges Deel 1"
 toc: true
 toc-depth: 2
-toon-videocolleges: true
 ---
 
-{{< include _deel-1-inhoud.qmd >}}
+## Videocollege 1 · Introductie tot digitale beeldanalyse {#college-1}
+
+**Duur:** 9:00
+
+```{=html}
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/LtfEUUmN0Hw" title="Videocollege 1: Introductie tot digitale beeldanalyse"
+    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
+```
+
+[Bekijk college 1 op YouTube](https://youtu.be/LtfEUUmN0Hw)
+
+### Samenvatting {#samenvatting-1}
+
+Met digitale beeldanalyse haal je informatie uit beelden. In de celbiologie kun je met microscopiebeelden meten wanneer cellen delen en hoe snel en in welke richting ze bewegen. Waar een tekening vooral laat zien hoe een cel eruitziet, laten metingen zien hoe groot een verschil is of hoe vaak een patroon voorkomt.
+
+**Sleutelbegrippen**
+
+| Term | Definitie |
+|------------------------------------|------------------------------------|
+| Beeldbewerking | Het verwerken of analyseren van digitale afbeeldingen om er informatie uit te halen. |
+| Lichtgevoelige chip | Elektronische sensor in een camera of telefoon die licht omzet in een digitaal signaal. |
+| Beeldherkenning | Automatisch identificeren van objecten of patronen in een afbeelding (bijv. nummerborden, vingerafdrukken). |
+| Quantitatieve microscopie | Microscopie waarbij beelden worden geanalyseerd om numerieke metingen te verkrijgen. |
+| 3D-rendering | Visuele weergave van driedimensionale data als een herkenbaar ruimtelijk beeld. |
+
+## Videocollege 2 · Beeld en camera als matrix {#college-2}
+
+**Duur:** 4:15
+
+```{=html}
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/inhrgnOzQwg" title="Videocollege 2: Beeld en camera als matrix"
+    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
+```
+
+[Bekijk college 2 op YouTube](https://youtu.be/inhrgnOzQwg)
+
+### Samenvatting {#samenvatting-2}
+
+Een digitaal beeld is een tweedimensionaal raster van getallen. In een 8-bits grijswaardenbeeld zijn 0 de minimale en 255 de maximale waarde. Een camera heeft een sensor, die ook uit een raster bestaat. Elk element meet de hoeveelheid licht die erop valt. Bij een kleurencamera meten sensorelementen rood, groen of blauw licht, waaruit de camera een kleurenbeeld samenstelt.
+
+**Sleutelbegrippen**
+
+| Term | Definitie |
+|------------------------------------|------------------------------------|
+| Matrix (beeld) | Tweedimensionaal raster van getallen dat een digitaal beeld representeert. |
+| Grijswaarde | Numerieke waarde (0–255) die de helderheid van één pixel aangeeft. |
+| ImageJ / Fiji | Softwarepakket voor beeldbewerking en -analyse, veelgebruikt in wetenschappelijk onderzoek. |
+| Lichtgevoelige chip | Elektronische sensor in een digitale camera die licht omzet in elektrische signalen. |
+| Kleurencamera | Camera waarvan de sensorpixels selectief gevoelig zijn voor rood, groen of blauw licht. |
+
+## Videocollege 3 · Bits, bytes en bitdiepte {#college-3}
+
+**Duur:** 6:59
+
+```{=html}
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/nontXDkUUXg" title="Videocollege 3: Bits, bytes en bitdiepte"
+    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
+```
+
+[Bekijk college 3 op YouTube](https://youtu.be/nontXDkUUXg)
+
+### Samenvatting {#samenvatting-3}
+
+Een bit heeft de waarde 0 of 1. In een byte hebben de acht bitposities elk een eigen gewicht, van 2⁰ tot 2⁷. Tel de gewichten van de bits die op 1 staan bij elkaar op. Staan alleen de bits met gewichten 2, 4, 32 en 64 aan, dan is de waarde 102. Een byte kan zo alle gehele getallen van 0 tot en met 255 opslaan. De bitdiepte bepaalt hoeveel intensiteitsniveaus een camera per pixel kan vastleggen: 8 bit geeft 256 niveaus, 12 bit 4096 en 16 bit 65.536.
+
+**Sleutelbegrippen**
+
+| Term | Definitie |
+|------------------------------------|------------------------------------|
+| Bit | Kleinste eenheid van digitale informatie; kan de waarde 0 of 1 aannemen. |
+| Byte | Groep van 8 bits; kan gehele getallen van 0 t/m 255 coderen. |
+| Binaire codering | Systeem waarbij getallen worden uitgedrukt als combinaties van nullen en enen. |
+| Bitdiepte | Het aantal bits per pixel; bepaalt het aantal onderscheidbare intensiteitsniveaus. |
+| Grijsniveau | Eén van de mogelijke intensiteitswaarden die een pixel in een grijswaardenbeeld kan hebben. |
+| 8-bit beeld | Beeld waarbij elke pixel een waarde tussen 0 (zwart) en 255 (wit) heeft. |
+| 16-bit beeld | Beeld met 65.536 mogelijke grijswaarden per pixel; gebruikt in wetenschappelijke imaging methods. |
+
+**Interactief voorbeeld: beeldgrootte en bitdiepte.** Open [Greyscale Image SizeR](apps/ImageSize.html). Houd de afmetingen gelijk en wissel tussen 8 en 16 bit. Wat verandert er aan het aantal grijsniveaus en de hoeveelheid pixeldata?
+
+## Videocollege 4 · Histogram, helderheid en contrast {#college-4}
+
+**Duur:** 8:26
+
+```{=html}
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/NgpDRvWMm4w" title="Videocollege 4: Histogram, helderheid en contrast"
+    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
+```
+
+[Bekijk college 4 op YouTube](https://youtu.be/NgpDRvWMm4w)
+
+### Samenvatting {#samenvatting-4}
+
+Een histogram laat zien hoeveel pixels elke grijswaarde hebben. De x-as geeft de grijswaarden aan, de y-as het aantal pixels. Een hoge piek bij 0 kan wijzen op een hoge bijdrage van donkere achtergrond. Met *Brightness & Contrast* pas je het weergavebereik aan zonder de pixelwaarden te wijzigen. Een donkere opname kun je lichter weergeven als de verschillen nog zijn gemeten. Pas helderheid en contrast toe op het hele beeld.
+
+**Sleutelbegrippen**
+
+| Term | Definitie |
+|------------------------------------|------------------------------------|
+| Histogram | Grafiek die de verdeling van pixelwaardes in een beeld weergeeft. |
+| Dynamisch bereik | Het verschil tussen de laagste en hoogste pixelwaarde die daadwerkelijk voorkomen in een beeld. |
+| Modus | De meest voorkomende waarde in een verdeling; in een fluorescentiebeeld vaak de achtergrondwaarde. |
+| Brightness & Contrast (B&C) | Weergavefunctie in ImageJ die de mapping van pixelwaardes naar schermkleuren aanpast zonder de data te wijzigen. |
+| Saturatie (overbelichting) | Toestand waarbij pixelwaardes de maximale waarde bereiken en structuurinformatie verloren gaat. |
+| Belichtingstijd | Tijdsduur gedurende welke de sensor licht opvangt; bepaalt mede de helderheid van het opgenomen beeld. |
+| Niet-destructieve bewerking | Bewerking die de originele pixeldata niet wijzigt (bijv. B&C aanpassing). |
+
+## Videocollege 5 · Aan de slag met ImageJ (Fiji) {#college-5}
+
+**Duur:** 4:11
+
+```{=html}
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/rt8IH5l38lI" title="Videocollege 5: Aan de slag met ImageJ (Fiji)"
+    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
+```
+
+[Bekijk college 5 op YouTube](https://youtu.be/rt8IH5l38lI)
+
+### Samenvatting {#samenvatting-5}
+
+In ImageJ/FIJI kun je beelden openen en weergeven. In het beeldvenster zie je de bitdiepte en de afmetingen; bij een kalibratie staan die ook in de gebruikte units (in microscopie is dat vaak micrometer).
+
+**Sleutelbegrippen**
+
+| Term | Definitie |
+|------------------------------------|------------------------------------|
+| Kalibratie | Handeling waardoor de afmetingen ook in een eenheid zoals micrometers worden weergegeven. |
+| TIFF | Bestandsformaat voor het opslaan van afbeeldingen zonder verlies van informatie. |
 
 ::: {.course-navigation}
 [Volgende: Kennistest Deel 1](kennistest-deel-1.qmd){.btn .btn-primary .course-next}

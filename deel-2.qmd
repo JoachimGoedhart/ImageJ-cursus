@@ -2,10 +2,98 @@
 title: "Videocolleges Deel 2"
 toc: true
 toc-depth: 2
-toon-videocolleges: true
 ---
 
-{{< include _deel-2-inhoud.qmd >}}
+## Videocollege 6 · Kleur, RGB en overlays {#college-6}
+
+**Duur:** 11:01
+
+```{=html}
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/hpAX0Ov5E1U" title="Videocollege 6: Kleur, RGB en overlays"
+    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
+```
+
+[Bekijk college 6 op YouTube](https://youtu.be/hpAX0Ov5E1U)
+
+### Samenvatting {#samenvatting-6}
+
+Een beeldscherm maakt kleuren door rood, groen en blauw licht toe te voegen aan een donkere achtergrond. Elke kanaal heeft 8-bits informatie en een RGB plaatje is 3x8 = 24 bit. Bij weergave van één fluorescentiekanaal wordt het beste contrast verkregen als een 'greyscale' LUT wordt gebruikt. In een overlay geef je elk kanaal een eigen kleur en deze worden gecombineerd om meerdere structuren weer te geven. Magenta en groen zijn beter te onderscheiden dan rood en groen voor kijkers met rood-groenkleurenblindheid. Waar magenta en groen overlappen, zie je wit.
+
+**Sleutelbegrippen**
+
+| Term | Definitie |
+|------------------------------------|------------------------------------|
+| Zichtbaar licht | Elektromagnetische straling met een golflengte van ca. 400–700 nm die door het menselijk oog als kleur wordt waargenomen. |
+| Kegeltjes | Lichtgevoelige cellen op het netvlies die selectief gevoelig zijn voor rood, groen of blauw licht. |
+| RGB-model | Kleurmodel waarbij alle kleuren worden samengesteld uit drie primaire kleuren: rood, groen en blauw. |
+| RGB-code | Drie getallen (0–255 elk) die de hoeveelheid rood, groen en blauw in een kleur specificeren. |
+| 24-bit kleurenbeeld | Kleurenopname met 3 × 8 bit per pixel (RGB); codeert ca. 16,7 miljoen kleuren. |
+| Overlay | Gecombineerde weergave van meerdere fluorescentieopnames waarbij elk kanaal een andere kleur krijgt. |
+| Colocalisatie | Ruimtelijke overlap van twee of meer moleculen of structuren in een beeld. |
+| Magenta | Mengkleur van rood en blauw (RGB: 255, 0, 255); in colocalisatie-overlays gebruikt als alternatief voor rood, zodat de kleur wit bij overlap zichtbaar wordt. Dit is ook zichtbaar voor kleurenblinden. |
+
+**Interactief voorbeeld:** Open [RGB-kleuren mengen](apps/RGB.html). Zet rood op 255 en blauw op 0. Schuif groen langzaam van 0 naar 255. Welke kleur zie je aan het eind?
+
+## Videocollege 7 · Valse kleuren en lookup tables (LUTs) {#college-7}
+
+**Duur:** 17:51
+
+```{=html}
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/65g9yiJXU_U" title="Videocollege 7: Valse kleuren en lookup tables (LUTs)"
+    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
+```
+
+[Bekijk college 7 op YouTube](https://youtu.be/65g9yiJXU_U)
+
+### Samenvatting {#samenvatting-7}
+
+Een lookup table (LUT) koppelt pixelwaarden aan grijstinten of kleuren. Met valse kleuren kun je kleine intensiteitsverschillen beter zichtbaar maken. Een andere of omgekeerde LUT verandert alleen de weergave. Bij waarde-inversie veranderen de opgeslagen getallen wél: in een 8-bits beeld wordt 0 bijvoorbeeld 255. Zo krijgen donkere banden op een westernblot hogere waarden dan de lichte achtergrond en kun je het signaal boven die achtergrond meten. Met een omgekeerde LUT kun je de banden daarna weer donker weergeven zonder de gemeten waarden opnieuw te wijzigen.
+
+**Sleutelbegrippen**
+
+| Term | Definitie |
+|------------------------------------|------------------------------------|
+| Lookup table (LUT) | Vertaaltabel die pixelwaardes (0–255) koppelt aan een weergavekleur. |
+| Valse-kleurenschaal | LUT waarbij pixelwaardes worden weergegeven als een reeks gekleurde tinten in plaats van grijstinten. |
+| Grijsschaal LUT | LUT waarbij R, G en B identiek zijn voor elke pixelwaarde; loopt van zwart (0,0,0) naar wit (255,255,255). |
+| LUT-inversie | Omdraaien van de weergaveschaal (bijv. zwart wordt wit) zonder de pixelwaardes te wijzigen. |
+| Waarde-inversie | Mathematisch omdraaien van pixelwaardes (nieuwe waarde = 255 − oude waarde); wijzigt de data. |
+| Kwantificatie (blot) | Het meten van de intensiteit van banden op een westernblot om eiwitniveaus te vergelijken. |
+
+## Videocollege 8 · Microscopiebeelden publiceren {#college-8}
+
+```{=html}
+<div class="ratio ratio-16x9 course-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/B6QZck0vG0k" title="Videocollege 8: Microscopiebeelden publiceren"
+    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
+```
+
+[Bekijk college 8 op YouTube](https://youtu.be/B6QZck0vG0k)
+
+## Publicatie Checklist
+
+[Bekijk de checklist (PNG)](images/Checklist-minimal.png) · [Download de checklist](images/Checklist-minimal.png){download="Checklist-minimal.png"}
+
+### Samenvatting {#samenvatting-8}
+
+Toon bij meetresultaten representatieve opnamen en markeer in het overzicht waar een uitvergroting vandaan komt. Scheid afzonderlijke opnamen met witruimte en lijn ze uit. Gebruik dezelfde helderheids- en contrastinstellingen als je intensiteiten wilt vergelijken. Toon losse kanalen in grijswaarden en kies voor een overlay bijvoorbeeld magenta en groen. Panelen met dezelfde vergroting kunnen een schaalbalk delen; een uitvergroting krijgt een eigen schaalbalk. Houd labels leesbaar en sla de gelabelde versie apart van het ruwe beeld op.
+
+**Sleutelbegrippen**
+
+| Term | Definitie |
+|------------------------------------|------------------------------------|
+| Representatief beeld | Opname die laat zien wat kenmerkend is voor het preparaat of de gemeten groep. |
+| Overlay | Gecombineerde weergave van beelden waarin kleuren de kanalen van elkaar onderscheiden. |
+| Schaalbalk / scalebar | Balk die aangeeft met welke werkelijke lengte een afstand in het beeld overeenkomt. |
+| Annotatie | Label, pijl of andere markering die aangeeft wat of waar de lezer moet kijken. |
 
 ::: {.course-navigation}
 [Vorige: Opdrachten Deel 1](opdrachten-deel-1.qmd){.btn .btn-outline-secondary}

@@ -86,12 +86,20 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./deel-1.html"> 
 <span class="menu-text">Deel 1</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./deel-2.html"> 
 <span class="menu-text">Deel 2</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./deel-3.html"> 
+<span class="menu-text">Deel 3</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -138,7 +146,7 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="praktijk-deel-2" class="level2">
 <h2 class="anchored" data-anchor-id="praktijk-deel-2">Praktijkopdrachten deel 2</h2>
-<p>Maak deze opdrachten na videocolleges 6–10 en de theoriequiz. <a href="downloads/imagej-oefenbestanden-deel-2.zip">Download de oefenbestanden voor deel 2 (ZIP)</a>, pak het ZIP-bestand uit en open de beelden in Fiji. Bewaar het resultaat van opdracht 18 voor opdracht 19.</p>
+<p>Maak deze opdrachten na videocolleges 6–8 en de theoriequiz. <a href="downloads/imagej-oefenbestanden-deel-2.zip">Download de oefenbestanden voor deel 2 (ZIP)</a>, pak het ZIP-bestand uit en open de beelden in Fiji.</p>
 <section id="lookup-tables-luts" class="level3">
 <h3 class="anchored" data-anchor-id="lookup-tables-luts">10. Lookup tables (LUTs)</h3>
 <p>Open <code>N1E.tif</code> en maak een kopie via <code>Image &gt; Duplicate</code>. Probeer op de kopie verschillende LUTs via <code>Image &gt; Lookup Tables</code>. Welke LUT laat details beter zien en welke geeft minder contrast? Vergelijk een weergave in valse kleuren met het grijswaardenbeeld. Lees op dezelfde plek de pixelwaarde af. Kies vervolgens <code>Image &gt; Lookup Tables &gt; Invert LUT</code>. Verandert de pixelwaarde nu?</p>
@@ -149,25 +157,17 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="een-kleurenoverlay-maken" class="level3">
 <h3 class="anchored" data-anchor-id="een-kleurenoverlay-maken">12. Een kleurenoverlay maken</h3>
-<p>In deze HeLa-beelden markeert DAPI de celkernen, rhodamine-falloïdine het actine en GFP het eiwit dat wordt onderzocht. De vraag is of de aanwezigheid van het GFP-gelabelde eiwit samenhangt met veranderingen in actine of in de vorm van de kern.</p>
+<p>In deze HeLa-beelden markeert DAPI de celkernen, rhodamine-phalloïdine het actine en GFP een eiwit dat wordt onderzocht. De vraag is of de aanwezigheid van het GFP-gelabelde eiwit samenhangt met veranderingen in actine.</p>
 <ol type="1">
 <li>Open <code>Triple-HeLa-nucleus.tif</code>, <code>Triple-HeLa-actin.tif</code> en <code>Triple-HeLa-GFP.tif</code>. Voeg ze samen via <code>Image &gt; Color &gt; Merge Channels</code> en zet <code>Create Composite</code> uit. Sla het resultaat op als TIFF, BMP of PNG. Open het opgeslagen bestand opnieuw en controleer of het een RGB-beeld is.</li>
-<li>Vergelijk de afzonderlijke kanalen met de overlay. Wat kun je zeggen over een mogelijk effect? Welke weergave laat je observatie het best zien?</li>
+<li>Herhaal dit, maar ipv een 3-kanaals overlay maak je een overlay die kleurenblind vriendelijk is.</li>
+<li>Vergelijk de afzonderlijke kanalen en de overlay. Kun je het effect van het met GFP gemarkeerde eiwit zien?</li>
+<li>Gebruik de checklist uit <a href="./deel-2.html#college-8">videocollege 8</a>: toon de losse kanalen in grijstinten naast de kleurenoverlay, lijn de panelen uit en geef met labels aan wat elk paneel toont.</li>
 <li>Ga uit van een beeldbreedte van 240 µm. Kalibreer het beeld en voeg een schaalbalk van 20 µm toe.</li>
-</ol>
-<p>Gebruik bij eigen beelden per kanaal een afzonderlijk grijswaardenbeeld. Voor een presentatiekopie kun je <code>Image &gt; Type &gt; 8-bit</code> gebruiken. Waarom is het minder geschikt om voor elk kanaal een al samengesteld RGB-beeld te gebruiken?</p>
-</section>
-<section id="meten-in-een-roi" class="level3">
-<h3 class="anchored" data-anchor-id="meten-in-een-roi">13. Meten in een ROI</h3>
-<p>Op de westernblot in <code>Blot-Phosphorylation.tif</code> zie je vijf tijdstippen (0, 5, 10, 30 en 60 minuten) na stimulatie met een groeihormoon. Donkere banden wijzen hier op meer fosforylering; de achtergrond is licht.</p>
-<ol type="1">
-<li>Meet de intensiteit van elke band met een ROI (een geselecteerd meetgebied) en meet ook de achtergrond. Keer het beeld zo om dat de banden hogere pixelwaarden hebben dan de achtergrond. Gebruik je daarvoor <code>Edit &gt; Invert</code> of <code>Image &gt; Lookup Tables &gt; Invert LUT</code>? Hoe corrigeer je voor de achtergrond?</li>
-<li>Open <code>Blot-Actin-control.tif</code>. Dit is de laadcontrole van dezelfde monsters. Meet de vijf actinebanden en corrigeer ook hier voor de achtergrond.</li>
-<li>Hoe gebruik je de laadcontrole om de fosforylering op de vijf tijdstippen te vergelijken? Kies een manier om het resultaat te presenteren.</li>
 </ol>
 </section>
 <section id="een-verschuiving-tussen-kanalen-corrigeren" class="level3">
-<h3 class="anchored" data-anchor-id="een-verschuiving-tussen-kanalen-corrigeren">14. Een verschuiving tussen kanalen corrigeren</h3>
+<h3 class="anchored" data-anchor-id="een-verschuiving-tussen-kanalen-corrigeren">13. Een verschuiving tussen kanalen corrigeren</h3>
 <p>Open <code>HeLa-Nucleus.tif</code> en <code>HeLa-NES.tif</code>. De beelden tonen respectievelijk een cyaan fluorescerend eiwit in de kern en een geel fluorescerend eiwit in het cytoplasma. Maak een kleurenoverlay om de verschuiving tussen de opnamen zichtbaar te maken.</p>
 <ol type="1">
 <li>Kies <code>Image &gt; Color &gt; Merge Channels</code> en laat <code>Create Composite</code> aan. Kies met de schuifbalk één kanaal.</li>
@@ -175,283 +175,116 @@ ul.task-list li input[type="checkbox"] {
 <li>Kies <code>Image &gt; Color &gt; Stack to RGB</code>. Sla de uitgelijnde overlay op als PNG of TIFF.</li>
 </ol>
 </section>
-<section id="het-verschil-tussen-tiff-en-jpeg-zichtbaar-maken" class="level3">
-<h3 class="anchored" data-anchor-id="het-verschil-tussen-tiff-en-jpeg-zichtbaar-maken">15. Het verschil tussen TIFF en JPEG zichtbaar maken</h3>
-<p>Open <code>mTurquoise-Tubulin-8bit.tif</code> en <code>mTurquoise-Tubulin-8bit.jpg</code>. Als Fiji de JPEG als RGB opent, maak dan een 8-bits grijswaardenkopie. Trek de JPEG af van de TIFF via <code>Process &gt; Image Calculator</code> en vink <code>32-bit (float) result</code> aan zodat negatieve verschillen behouden blijven. Pas het weergavecontrast van het verschilbeeld aan. Waar zie je de grootste verschillen?</p>
-</section>
-<section id="beeldkwaliteit-beoordelen" class="level3">
-<h3 class="anchored" data-anchor-id="beeldkwaliteit-beoordelen">16. Beeldkwaliteit beoordelen</h3>
-<p>Open <code>UV-Flatfield_40x-01.TIF</code>, <code>UV-Flatfield_40x-02.TIF</code> en de achtergrondopname <code>UV-Flatfield_40x-bg.TIF</code>. De eerste twee zijn opnamen van dezelfde homogene fluorescerende oplossing onder UV-licht.</p>
-<ol type="1">
-<li>Corrigeer beide beelden voor de achtergrond. Deel het ene gecorrigeerde beeld door het andere met <code>Process &gt; Image Calculator</code> en maak een 32-bits resultaat. Wat verwacht je bij twee identieke beelden? Controleer dat door een beeld door zichzelf te delen.</li>
-<li>Maak een histogram van het quotiënt van de twee verschillende opnamen. Waardoor liggen de waarden verspreid rond 1?</li>
-<li>Pas op beide gecorrigeerde beelden hetzelfde <code>Smooth</code>- of <code>Median</code>-filter toe. Deel ze opnieuw en vergelijk de histogrammen. Herhaal dit op nieuwe kopieën met een mediaanfilter met straal 10 pixels.</li>
-</ol>
-</section>
-<section id="kolonies-tellen" class="level3">
-<h3 class="anchored" data-anchor-id="kolonies-tellen">17. Kolonies tellen</h3>
-<p>Open <code>colonies.tif</code>. Kies een drempelwaarde, maak een binair masker en tel de kolonies met <code>Analyze &gt; Analyze Particles</code>. Probeer vóór het drempelen een filter toe te passen en vergelijk de resultaten. Noteer je drempel, instellingen en uiteindelijke telling. Hoe dicht ligt die bij je handmatige telling? Waarom zijn sommige kolonies lastig afzonderlijk te tellen?</p>
-</section>
-<section id="vlakveldcorrectie" class="level3">
-<h3 class="anchored" data-anchor-id="vlakveldcorrectie">18. Vlakveldcorrectie</h3>
-<p>Open <code>Objects-illumination-uneven.tif</code>. Trek ongeveer 108 af als achtergrondwaarde en bekijk het histogram via <code>Analyze &gt; Histogram</code>. Corrigeer ongelijke belichting door het achtergrondgecorrigeerde beeld te delen door <code>UV-Flatfield_40x.TIF</code>. Gebruik een 32-bits resultaat en vermenigvuldig het met het maximum van het vlakveldbeeld (1588). Vergelijk het histogram met dat van het ongecorrigeerde beeld. Zet het resultaat om naar 8-bits grijswaarden en sla het op voor opdracht 19.</p>
-</section>
-<section id="oppervlakte-en-intensiteit-per-object-meten" class="level3">
-<h3 class="anchored" data-anchor-id="oppervlakte-en-intensiteit-per-object-meten">19. Oppervlakte en intensiteit per object meten</h3>
-<p>Maak van het gecorrigeerde beeld uit opdracht 18 een kopie. Segmenteer de ronde objecten op de kopie door een drempel te kiezen en een binair masker te maken. Gebruik <code>Analyze &gt; Analyze Particles</code> met <code>Add to Manager</code> om de ROI’s op te slaan.</p>
-<p>Meet voor elk object <code>Area</code> en <code>Mean gray value</code>. Op welk beeld voer je die metingen uit? Voor welke grootheid is de vlakveldcorrectie nodig? Kun je in de resultaten twee groepen onderscheiden, met zwak en sterk signaal?</p>
-</section>
-<section id="verandering-van-celoppervlakte-visualiseren" class="level3">
-<h3 class="anchored" data-anchor-id="verandering-van-celoppervlakte-visualiseren">20. Verandering van celoppervlakte visualiseren</h3>
-<p>Open <code>Thrombin-control.tif</code>. Gebruik de schuifbalk om te bekijken hoe de cellen in de loop van de tijd veranderen. Kopieer met <code>Image &gt; Duplicate</code> het eerste beeld (00:00) en het laatste beeld (20:00). Zet ze zo nodig om naar 8-bits grijswaarden en segmenteer met vergelijkbare instellingen. Controleer dat in beide maskers de achtergrond 0 is en de celpixels 255 zijn.</p>
-<ol type="1">
-<li>Trek via <code>Process &gt; Math &gt; Subtract</code> 254 af van het eerste 8-bits masker en 253 van het laatste. Negatieve waarden blijven in deze 8-bits beelden niet behouden: achtergrond blijft dus 0.</li>
-<li>Tel de twee beelden op via <code>Process &gt; Image Calculator</code>. Welke waarden komen in het resultaat voor? Kies via <code>Image &gt; Color &gt; Edit LUT</code> zwart voor 0, wit voor 3 en twee verschillende kleuren voor 1 en 2. Wat stelt elke kleur voor?</li>
-<li>Herhaal de werkwijze met <code>Thrombin-inhibitor.tif</code>. Vergelijk beide resultaatbeelden. Welke verschillen zie je en wat kun je daaruit concluderen?</li>
-</ol>
+<section id="presentatie-van-microscopie-data" class="level3">
+<h3 class="anchored" data-anchor-id="presentatie-van-microscopie-data">14. Presentatie van microscopie data</h3>
+<p>In een publicatie wordt het onderstaande figuur weergegeven. Noem minimaal 3 aspecten die goed zijn en minimaal 2 aspecten die verbeterd kunnen worden.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/Opdracht-14.png" class="img-fluid figure-img"></p>
+<figcaption>Afbeelding bij opdracht 14</figcaption>
+</figure>
+</div>
 </section>
 </section>
 <section id="antwoorden-deel-2" class="level2">
 <h2 class="anchored" data-anchor-id="antwoorden-deel-2">Controleer je antwoorden</h2>
 <p>Open een antwoord nadat je de opdracht zelf hebt geprobeerd.</p>
-<div class="callout callout-style-default callout-note callout-titled" title="10. Lookup tables (LUTs)">
+<div class="callout callout-style-default callout-note callout-titled" title="Antwoord 10: Lookup tables (LUTs)">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Opmerking</span>Lookup tables (LUTs)
+<span class="screen-reader-only">Opmerking</span>Antwoord 10: Lookup tables (LUTs)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Een LUT verandert welke kleur bij elke pixelwaarde hoort. Ook <code>Invert LUT</code> wijzigt alleen die koppeling. Op dezelfde plek lees je dus dezelfde waarde af, zelfs als een helder detail er donker uit gaat zien. Bij een LUT zoals <code>Fire</code> kunnen kleine intensiteitsverschillen opvallen als ze aan weerszijden van een kleurovergang liggen. Een LUT met weinig helderheidsverschil in het relevante bereik kan details juist minder zichtbaar maken. Welke weergave het best werkt, hangt af van het detail dat je wilt tonen.</p>
+<p>Een LUT verandert welke kleur bij elke pixelwaarde hoort. Ook <code>Invert LUT</code> wijzigt alleen die koppeling. Op dezelfde plek lees je dus dezelfde waarde af, zelfs als een helder detail er donker uit gaat zien. Bij een LUT zoals <code>Fire</code> kunnen kleine intensiteitsverschillen opvallen als ze aan weerszijden van een kleurovergang liggen. Een LUT met weinig helderheidsverschil in het relevante bereik kan details juist minder zichtbaar maken.</p>
 </div>
 </div>
 </div>
-<div class="callout callout-style-default callout-note callout-titled" title="11. Contrast in kleur en grijstinten">
+<div class="callout callout-style-default callout-note callout-titled" title="Antwoord 11: Contrast in kleur en grijstinten">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Opmerking</span>Contrast in kleur en grijstinten
+<span class="screen-reader-only">Opmerking</span>Antwoord 11: Contrast in kleur en grijstinten
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>De fijne actinestructuren zijn doorgaans het duidelijkst in grijstinten. De blauwe LUT oogt donkerder en kleine helderheidsverschillen vallen minder op. Rood kan beter leesbaar zijn dan blauw, maar voegt geen intensiteitsinformatie toe. Vergelijk op dezelfde vergroting en houd het weergavebereik gelijk.</p>
+<p>De fijne actinestructuren zijn doorgaans het duidelijkst in grijstinten, want wit op zwart geeft het hoogst mogelijke contrast. De blauwe LUT oogt donkerder en kleine helderheidsverschillen vallen minder op. Rood kan beter leesbaar zijn dan blauw, maar geeft nog steeds een lager contrast dan een greyscale LUT.</p>
 </div>
 </div>
 </div>
-<div class="callout callout-style-default callout-note callout-titled" title="12. Een kleurenoverlay maken">
+<div class="callout callout-style-default callout-note callout-titled" title="Antwoord 12: Een kleurenoverlay maken">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Opmerking</span>Een kleurenoverlay maken
+<span class="screen-reader-only">Opmerking</span>Antwoord 12: Een kleurenoverlay maken
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Het opgeslagen resultaat hoort een RGB-beeld te zijn. Met 696 pixels over 240 µm is de schaal ongeveer 0,345 µm per pixel. Stel met <code>Analyze &gt; Set Scale</code> de afstand in pixels in op 696, de bekende afstand op 240 en de eenheid op µm. Een schaalbalk van 20 µm beslaat dan ongeveer 58 pixels.</p>
-<p>Toon de drie kanalen los om te zien welke cellen GFP-signaal hebben en hoe hun actine en kernen eruitzien. Gebruik de overlay om te zien welke signalen bij dezelfde cel horen. Eén overlay is onvoldoende om een effect op actinepolymerisatie of kernvorm aan te tonen. Daarvoor heb je metingen en een geschikte vergelijking met controlecellen nodig. Gebruik bij het samenvoegen een grijswaardenbeeld per fluorofore opname: een RGB-beeld bevat al drie kleurcomponenten en is geen enkel intensiteitskanaal meer.</p>
+<p>Als je een overlay maakt, controleer dan dat het opgeslagen resultaat een RGB-beeld is. Voor een kleurenblind-vriendelijke weergave maak je een overlay van de actine beeld met het GFP beeld. Gebruik daarbij de kleuren Magenta (=Rood+Blauw) en Groen.</p>
+<p>Toon de twee kanalen los om te laten zien welke cellen GFP-signaal hebben en hoe hun actine eruitziet. De cellen met GFP hebben een helderder actine skelet (er is meer gepolymeriseerd actine aanwezig). De overlay wordt gebruikt om dat beter zichtbaar te maken. Voor de juiste presentatie van meerkanaals data laat je de individuele kanalen zien in grijstinten, naast de overlay. Stel met <code>Analyze &gt; Set Scale</code> de afstand in pixels in op 696, de bekende afstand op 240 en de eenheid op µm. Vervolgens kun je een scalebar plaatsen in de hoek rechtsonder. Let op; deselecteer “overlay” dan wordt de scalebar aan je plaatje toegevoegd. Dit is onherstelbaar, en noodzakelijk als je het plaatje wilt opslaan met de scalebar erin. Doe dit niet met ruwe data!</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="images/antwoorden/opdracht-12.png" class="img-fluid figure-img"></p>
+<p><img src="images/antwoorden/opdracht-12_Montage-colorblind.png" class="img-fluid figure-img"></p>
 <figcaption>Voorbeeldafbeelding: de drie afzonderlijke HeLa-kanalen naast de RGB-overlay met kleurlegenda en een schaalbalk van 20 µm.</figcaption>
 </figure>
 </div>
 </div>
 </div>
 </div>
-<div class="callout callout-style-default callout-note callout-titled" title="13. Meten in een ROI">
+<div class="callout callout-style-default callout-note callout-titled" title="Antwoord 13: Een verschuiving tussen kanalen corrigeren">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Opmerking</span>Meten in een ROI
+<span class="screen-reader-only">Opmerking</span>Antwoord 13: Een verschuiving tussen kanalen corrigeren
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Gebruik <code>Edit &gt; Invert</code> op kopieën van beide blots zodat de banden hogere waarden krijgen dan de achtergrond. <code>Invert LUT</code> maakt de banden alleen optisch helder. Kies vergelijkbare ROI’s, meet naast elke band de lokale achtergrond en trek de gemiddelde achtergrondwaarde af van de gemiddelde waarde in de band-ROI. Bij een geïntegreerde meting trek je het achtergrondgemiddelde maal de ROI-oppervlakte in pixels af van de som van de pixelwaarden.</p>
-<p>Deel per tijdstip het gecorrigeerde fosforyleringssignaal door het gecorrigeerde actinesignaal. Laat in een tabel of lijngrafiek zien hoe deze verhouding door de tijd verandert. De precieze waarden hangen af van de gekozen bandgrenzen en achtergrond-ROI’s.</p>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-note callout-titled" title="14. Een verschuiving tussen kanalen corrigeren">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Opmerking</span>Een verschuiving tussen kanalen corrigeren
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>De kern en het cytoplasma bevatten verschillende structuren. Zoek bij het uitlijnen dus niet naar maximale kleuroverlap. Controleer bij meerdere cellen of de kern op een aannemelijke plek binnen de cel valt en of een verschuiving in dezelfde richting het beeld als geheel verbetert. Sla de RGB-overlay op als presentatiebeeld en behoud de losse kanalen voor metingen.</p>
+<p>Zorg bij uitlijnen er voor dat de kern netjes omgeven wordt door het cytoplasma. Controleer bij meerdere cellen of de kern op een aannemelijke plek binnen de cel valt en of een verschuiving in dezelfde richting het beeld als geheel verbetert. Sla de RGB-overlay op als presentatiebeeld.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="images/antwoorden/opdracht-14.png" class="img-fluid figure-img"></p>
+<p><img src="images/antwoorden/opdracht-14_aligned.png" class="img-fluid figure-img"></p>
 <figcaption>Voorbeeldafbeelding: de overlay vóór en na de uitlijning, met dezelfde kleuren en uitsnede. Vermeld de toegepaste verschuiving in pixels.</figcaption>
 </figure>
 </div>
 </div>
 </div>
 </div>
-<div class="callout callout-style-default callout-note callout-titled" title="15. Het verschil tussen TIFF en JPEG zichtbaar maken">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout callout-style-default callout-note callout-titled" title="Antwoord 14: Presentatie van microscopie data">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Opmerking</span>Het verschil tussen TIFF en JPEG zichtbaar maken
+<span class="screen-reader-only">Opmerking</span>Antwoord 14: Presentatie van microscopie data
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Een identieke kopie zou bij aftrekken overal nul opleveren. In het verschilbeeld zie je zowel positieve als negatieve waarden doordat JPEG bij het comprimeren informatie weglaat. Vergroot het weergavecontrast rond nul om kleine afwijkingen zichtbaar te maken. Kijk naar randen, fijne structuren en eventuele blokpatronen. De contrastinstelling verandert de verschilwaarden zelf niet.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/antwoorden/opdracht-15.png" class="img-fluid figure-img"></p>
-<figcaption>Voorbeeldafbeelding: een uitsnede van het 32-bits verschilbeeld, met een legenda die aangeeft hoe negatieve waarden, nul en positieve waarden worden weergegeven.</figcaption>
-</figure>
-</div>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-note callout-titled" title="16. Beeldkwaliteit beoordelen">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Opmerking</span>Beeldkwaliteit beoordelen
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Trek van beide vlakveldopnamen dezelfde achtergrond af. Je kunt de achtergrondopname pixel voor pixel aftrekken, of het gemiddelde ervan als constante gebruiken. Bij twee identieke beelden is het quotiënt 1 waar de noemer niet nul is. Voor de twee meegeleverde opnamen ligt het quotiënt dicht bij 1, maar opnamevariatie en ruis zorgen voor spreiding. Eerst filteren vermindert die spreiding doorgaans. Met straal 10 wordt de piek meestal smaller; let erop dat zo’n groot filter ook echte lokale verschillen kan afvlakken. Gebruik bij het vergelijken dezelfde histogramassen.</p>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-note callout-titled" title="17. Kolonies tellen">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Opmerking</span>Kolonies tellen
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-8" class="callout-8-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Er is geen vaste telling voor alle instellingen. Vergelijk de ROI-contouren van <code>Analyze Particles</code> met het bronbeeld en je handmatige telling. Een filter kan ruis onderdrukken, maar een lage drempel kan naburige kolonies samenvoegen en een hoge drempel kan zwakke kolonies missen. <code>Watershed</code> kan sommige aaneengesloten kolonies scheiden en kan andere juist opsplitsen. Noteer het verschil met je handmatige telling en wijs aan waar dat verschil vandaan komt.</p>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-note callout-titled" title="18. Vlakveldcorrectie">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Opmerking</span>Vlakveldcorrectie
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-9" class="callout-9-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Bereken per pixel <code>(objectbeeld − 108) / vlakveld × 1588</code>. Het meegeleverde vlakveld is al voorbereid; je hoeft de afzonderlijke UV-opnamen daarvoor niet opnieuw te middelen. Na correctie hoort een object met gelijk signaal aan de rand en in het midden vergelijkbare waarden te hebben. In het histogram zijn de twee intensiteitsgroepen daardoor beter te onderscheiden. Stel vóór de omzetting naar 8 bit een bereik in waarin beide groepen zichtbaar blijven. Bewaar de 32-bits versie als je de oorspronkelijke gecorrigeerde intensiteitsschaal wilt behouden.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/antwoorden/opdracht-18.png" class="img-fluid figure-img"></p>
-<figcaption>Voorbeeldafbeelding: het ongecorrigeerde beeld en het gecorrigeerde 32-bits beeld naast elkaar, met hetzelfde weergavebereik en eventueel een histogram per beeld.</figcaption>
-</figure>
-</div>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-note callout-titled" title="19. Oppervlakte en intensiteit per object meten">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Opmerking</span>Oppervlakte en intensiteit per object meten
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-10" class="callout-10-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Gebruik het binaire masker om de ROI’s te vinden. Meet daarna in die ROI’s op het gecorrigeerde grijswaardenbeeld, niet op het masker. Het masker zou voor alle objectpixels immers dezelfde intensiteitswaarde geven. Bij dezelfde ROI verandert de oppervlakte niet door intensiteitscorrectie; ongelijke belichting kan wel beïnvloeden hoe goed de segmentatie de rand vindt. De gemiddelde intensiteit is pas goed vergelijkbaar na correctie. In de kolom <code>Mean</code> verwacht je twee groepen: zwakke en heldere objecten.</p>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-note callout-titled" title="20. Verandering van celoppervlakte visualiseren">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Opmerking</span>Verandering van celoppervlakte visualiseren
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-11" class="callout-11-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>De som van de twee maskers levert vier categorieën op:</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Waarde</th>
-<th>Betekenis</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>0</td>
-<td>Achtergrond op beide tijdstippen (zwart)</td>
-</tr>
-<tr class="even">
-<td>1</td>
-<td>Cel op 00:00, achtergrond op 20:00</td>
-</tr>
-<tr class="odd">
-<td>2</td>
-<td>Achtergrond op 00:00, cel op 20:00</td>
-</tr>
-<tr class="even">
-<td>3</td>
-<td>Cel op beide tijdstippen (wit)</td>
-</tr>
-</tbody>
-</table>
-<p>Bij trombine alleen zie je meer gebied dat eerst wel en later niet door een cel wordt ingenomen dan andersom. Dat past bij het intrekken van de cellen. In de stack met remmer is dat nettoverlies kleiner; daar kunnen wel plaatselijke veranderingen zichtbaar blijven. Gebruik dezelfde criteria voor beide stacks en controleer in de bronbeelden of het patroon niet vooral door een verschuiving, ruismasker of andere drempel komt.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/antwoorden/opdracht-20.png" class="img-fluid figure-img"></p>
-<figcaption>Voorbeeldafbeelding: de twee vierkleurenkaarten naast elkaar, met één legenda voor achtergrond, verlies, winst en overlap. Vermeld de tijdstippen en gebruikte segmentatie-instellingen.</figcaption>
-</figure>
-</div>
+<p>Goed: De individuele kanalen worden in greyscale weergegeven. De overlay is in groen/magenta en dat is kleurenblind vriendelijk. Er is een duidelijke witte ruimte tussen de afbeeldingen. De labelin van de kanalen is duidelijk leesbaar, en deze overlapt niet met objecten in het figuur. Verbeter: Breng een schaalbalk aan. Geef in de overlay aan wat groen en wat magenta is gekleurd. Gebruik een lagere vergroting voor een representatief beeld of laat meer afbeeldingen van cellen zien. Eventueel zou een kwantificatie van de overlap toegevoegd kunnen worden.</p>
 </div>
 </div>
 </div>
 <div class="course-navigation">
 <p><a href="./kennistest-deel-2.html" class="btn btn-outline-secondary">Vorige: Kennistest Deel 2</a></p>
-<p><a href="./index.html" class="btn btn-primary course-next">Terug naar het cursusoverzicht</a></p>
+<p><a href="./deel-3.html" class="btn btn-primary course-next">Volgende: Videocolleges Deel 3</a></p>
 </div>
 
 

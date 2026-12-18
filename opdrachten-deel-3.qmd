@@ -1,0 +1,13 @@
+---
+title: "Opdrachten Deel 3"
+toc: true
+toc-depth: 2
+---
+
+{{< include _praktijk-3.qmd >}}
+
+::: {.course-navigation}
+[Vorige: Kennistest Deel 3](kennistest-deel-3.qmd){.btn .btn-outline-secondary}
+
+[Terug naar het cursusoverzicht](index.qmd){.btn .btn-primary .course-next}
+:::
