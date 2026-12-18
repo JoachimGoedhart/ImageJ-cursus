@@ -15,10 +15,9 @@ Open `HeLa-Actin.tif` en maak een kopie. Pas de blauwe LUT toe op de kopie en ve
 In deze HeLa-beelden markeert DAPI de celkernen, rhodamine-phalloïdine het actine en GFP een eiwit dat wordt onderzocht. De vraag is of de aanwezigheid van het GFP-gelabelde eiwit samenhangt met veranderingen in actine.
 
 1.  Open `Triple-HeLa-nucleus.tif`, `Triple-HeLa-actin.tif` en `Triple-HeLa-GFP.tif`. Voeg ze samen via `Image > Color > Merge Channels` en zet `Create Composite` uit. Sla het resultaat op als TIFF, BMP of PNG. Open het opgeslagen bestand opnieuw en controleer of het een RGB-beeld is.
-2.  Herhaal dit, maar ipv een 3-kanaals overlay maak je een overlay die kleurenblind vriendelijk is.
+2.  Herhaal dit, maar ipv een 3-kanaals overlay maak je een overlay van twee kleuren die kleurenblind vriendelijk is (welke twee kanalen kies je?).
 3.  Vergelijk de afzonderlijke kanalen en de overlay. Kun je het effect van het met GFP gemarkeerde eiwit zien?
-4.  Gebruik de checklist uit [videocollege 8](deel-2.qmd#college-8): toon de losse kanalen in grijstinten naast de kleurenoverlay, lijn de panelen uit en geef met labels aan wat elk paneel toont.
-5.  Ga uit van een beeldbreedte van 240 µm. Kalibreer het beeld en voeg een schaalbalk van 20 µm toe.
+4.  Ga uit van een beeldbreedte van 240 µm. Kalibreer het beeld en voeg een schaalbalk van 20 µm toe.
 
 ### 13. Een verschuiving tussen kanalen corrigeren
 

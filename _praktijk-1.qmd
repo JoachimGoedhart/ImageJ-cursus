@@ -1,7 +1,6 @@
 ## Praktijkopdrachten deel 1 {#praktijk-deel-1}
 
-Maak deze opdrachten na videocolleges 1–5 en de theoriequiz. [Download de oefenbestanden voor deel 1 (ZIP)](downloads/imagej-oefenbestanden-deel-1.zip), pak het ZIP-bestand uit en open de beelden in Fiji. Bewaar bewerkte beelden onder een nieuwe naam.
-De antwoorden vind je onderaan de pagina.
+Maak deze opdrachten na videocolleges 1–5 en de theoriequiz. [Download de oefenbestanden voor deel 1 (ZIP)](downloads/imagej-oefenbestanden-deel-1.zip), pak het ZIP-bestand uit en open de beelden in Fiji. Bewaar bewerkte beelden onder een nieuwe naam. De antwoorden vind je onderaan de pagina.
 
 ::: {.callout-tip collapse="true" title="Aan de slag met Fiji"}
 **Openen en sluiten.** Open `Nucleus.tif` via `File > Open`. In dit grijswaardenbeeld zijn de celkernen gemarkeerd. De bestandsnaam staat in de titelbalk van het scherm met het plaatje; met `Image > Rename` kun je het scherm/venster hernoemen. Sluit het beeld via `File > Close` en open het opnieuw door het bestand op de Fiji-knoppenbalk te slepen. Gebruik op een Mac de Command-toets waar een sneltoets in de Windows-versie Ctrl gebruikt.

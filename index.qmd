@@ -2,27 +2,25 @@
 title: "Cursus digitale beeldanalyse met ImageJ/FIJI"
 ---
 
-Met ImageJ (Fiji) kun je beelden bekijken, bewerken en meten. In twaalf videocolleges leer je wat digitale beelden zijn en hoe je ze gebruikt om onderzoeksvragen te beantwoorden. Elk deel heeft een kennistest en praktijkopdrachten.
+Met ImageJ (Fiji) kun je beelden bekijken, bewerken en meten. In twaalf videocolleges leer je wat digitale beelden zijn en hoe je ze gebruikt om onderzoeksvragen te beantwoorden. Elk deel heeft een kennistest (\~20 minuten per deel) en praktijkopdrachten om te oefenen met ImageJ/FIJI.
 
-### [Deel 1 · Videocolleges 1–5](deel-1.qmd)
+### [Deel 1 · Videocolleges 1–5 · \~35 min](deel-1.qmd)
 
 Van pixels, bitdiepte en histogrammen naar de eerste kennismaking met ImageJ/Fiji. Test je kennis met de [quiz bij deel 1](kennistest-deel-1.qmd) (vragen 1–8).
 
-Na de quiz: [praktijkopdrachten 1–9 en antwoorden](opdrachten-deel-1.qmd).
+Na de quiz: [praktijkopdrachten 1–9](opdrachten-deel-1.qmd) (\~ 2uur).
 
-### [Deel 2 · Videocolleges 6–8](deel-2.qmd)
+### [Deel 2 · Videocolleges 6–8 · \~45 min](deel-2.qmd)
 
 Werk met kleur, overlays en lookup tables. Leer hoe je microscopiebeelden presenteert in een figuur. Test je kennis met de [quiz bij deel 2](kennistest-deel-2.qmd) (vragen 9–16).
 
-Na de quiz: [praktijkopdrachten 10–14 en antwoorden](opdrachten-deel-2.qmd).
+Na de quiz: [praktijkopdrachten 10–14](opdrachten-deel-2.qmd) (\~ 2uur). .
 
-### [Deel 3 · Videocolleges 9–12](deel-3.qmd)
+### [Deel 3 · Videocolleges 9–12 · \~40 min](deel-3.qmd)
 
-Reken met beelden, pas filters toe en leer hoe je objecten herkent en meet. Gebruik de macrorecorder om terugkerende bewerkingen te automatiseren. Test je kennis met de [quiz bij deel 3](kennistest-deel-3.qmd) (vragen 17–24).
+Reken met beelden, pas filters toe en leer hoe je objecten herkent en meet. Gebruik eventueel de macrorecorder om terugkerende bewerkingen te automatiseren. Test je kennis met de [quiz bij deel 3](kennistest-deel-3.qmd) (vragen 17–24).
 
-Na de quiz: [praktijkopdrachten 15–21 en antwoorden](opdrachten-deel-3.qmd).
-
-Bij elk college vind je een samenvatting. In de quiz kun je testen of je de stof in de video's begrepen hebt.
+Na de quiz: [praktijkopdrachten 15–21](opdrachten-deel-3.qmd) (\~ 2uur).
 
 ## Publicatie Checklist
 

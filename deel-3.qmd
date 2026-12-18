@@ -96,9 +96,11 @@ Bij segmentatie scheid je objecten van de achtergrond door een drempelwaarde te 
 | ROI Manager | ImageJ-venster waarin alle geïdentificeerde ROI's worden opgeslagen en beheerd. |
 | Set Measurements | ImageJ-instelling waarmee wordt bepaald welke parameters (bijv. oppervlakte, gemiddelde intensiteit) worden gemeten. |
 
-## Videocollege 12 · De macrorecorder in Fiji {#college-12}
+## Videocollege 12 · Optioneel: De macrorecorder in Fiji {#college-12}
 
-**Gesproken taal:** Engels.
+**Duur:** 12:33 · **Gesproken taal:** Engels.
+
+De macrorecorder is een gevanceerd onderwerp en **het is optioneel**. Het is niet noodzakelijk om dit te beheersen, maar het kan een handig hulpmiddel zijn.
 
 ```{=html}
 <div class="ratio ratio-16x9 course-video">
@@ -112,7 +114,7 @@ Bij segmentatie scheid je objecten van de achtergrond door een drempelwaarde te 
 
 ### Samenvatting {#samenvatting-12}
 
-De macrorecorder zet handelingen in Fiji om in bewerkbare tekst. In het college neem je een reeks stappen voor kernsegmentatie op, verwijder je overbodige proefstappen en controleer je het resultaat door de macro opnieuw uit te voeren op het oorspronkelijke beeld. Met **Process \> Batch \> Macro** voer je de macro uit op meerdere opnamen. Kies een aparte uitvoermap om de ruwe en bewerkte beelden gescheiden te houden. Controleer na afloop of de uitvoerbestanden er zijn en of de segmentatie is gelukt.
+De macrorecorder kan bewerkings stappen opnemen en deze handelingen in Fiji omzetten in bewerkbare tekst. Er wordt een voorbeeld gegeven van het automatiseren van kernsegmentatie.
 
 **Sleutelbegrippen**
 
